@@ -4,223 +4,223 @@
   xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>sysin</title>
-    <link>https://sysin.org/</link>
+    <link>https://sysin.cn/</link>
     <image>
-      <url>https://sysin.org/img/favicon.png</url>
+      <url>https://sysin.cn/img/favicon.png</url>
       <title>sysin</title>
-      <link>https://sysin.org/</link>
+      <link>https://sysin.cn/</link>
     </image>
-    <atom:link href="https://sysin.org/rss.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://sysin.cn/rss.xml" rel="self" type="application/rss+xml"/>
     <description>专注于操作系统级和 IT 专业类软件产品分享和技术研究</description>
     <pubDate>Wed, 02 Dec 2026 02:15:17 GMT</pubDate>
     <generator>sysin.org</generator>
     <item>
       <title>Cisco IOS XRd vRouter 26.2.2 - 容器化的 IOS XR 操作系统</title>
-      <link>https://sysin.org/blog/cisco-ios-xrd/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/cisco-ios-xrd/</guid>
+      <link>https://sysin.cn/blog/cisco-ios-xrd/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/cisco-ios-xrd/</guid>
       <pubDate>Wed, 02 Dec 2026 01:26:22 GMT</pubDate>
       <description>XRd 是一种容器化的 XR 操作系统，可以部署在任何类型的本地基础设施或公有云基础设施上。XRd 将业界领先的路由协议栈带入云环境，提供一致的 XR 使用体验。</description>
     </item>
     <item>
       <title>SonicWall NSv SonicOSX 8.2.3 - 面向虚拟化和云环境的下一代防火墙</title>
-      <link>https://sysin.org/blog/sonicwall-nsv/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/sonicwall-nsv/</guid>
+      <link>https://sysin.cn/blog/sonicwall-nsv/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/sonicwall-nsv/</guid>
       <pubDate>Wed, 02 Dec 2026 01:15:00 GMT</pubDate>
       <description>SonicWall NSv 是一款基于软件的下一代防火墙（NGFW），以虚拟机（VM）或云实例的形式交付。所有型号均支持 VMware ESXi、Microsoft Hyper-V、KVM、AWS 和 Azure；Gen 8 新增了对 Proxmox 的支持。</description>
     </item>
     <item>
       <title>NAKIVO Backup &amp; Replication 11.3 - 备份、勒索软件防护与灾难恢复</title>
-      <link>https://sysin.org/blog/nakivo-backup-11/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/nakivo-backup-11/</guid>
+      <link>https://sysin.cn/blog/nakivo-backup-11/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/nakivo-backup-11/</guid>
       <pubDate>Tue, 01 Dec 2026 01:11:11 GMT</pubDate>
       <description>NAKIVO Backup &amp; Replication 11.3 发布，VMware 到 Proxmox VE 的迁移、勒索软件检测、Proxmox 灾难恢复功能扩展，以及更广泛的平台支持。</description>
     </item>
     <item>
       <title>Linux 产品链接汇总</title>
-      <link>https://sysin.org/blog/linux/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/linux/</guid>
+      <link>https://sysin.cn/blog/linux/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/linux/</guid>
       <pubDate>Tue, 01 Dec 2026 01:06:00 GMT</pubDate>
       <description>Linux 是构建现代计算世界的开放操作系统内核。源于开放，生于协作，共同塑造更加开放、自由而美好的计算世界。</description>
     </item>
     <item>
       <title>VMware 产品下载汇总</title>
-      <link>https://sysin.org/blog/vmware/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vmware/</guid>
+      <link>https://sysin.cn/blog/vmware/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/vmware/</guid>
       <pubDate>Tue, 01 Dec 2026 01:02:00 GMT</pubDate>
       <description>VMware 面向现代数据中心构建虚拟化与软件定义基础设施，以软件的方式统一计算、网络与存储。</description>
     </item>
     <item>
       <title>Nexpose 8.70 for Linux &amp; Windows - 漏洞扫描</title>
-      <link>https://sysin.org/blog/nexpose/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/nexpose/</guid>
+      <link>https://sysin.cn/blog/nexpose/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/nexpose/</guid>
       <pubDate>Tue, 01 Dec 2026 01:01:05 GMT</pubDate>
       <description>Rapid7 Nexpose 是一款专业的漏洞扫描与漏洞管理软件，支持自动化资产发现、漏洞检测、风险优先级分析、合规审计及详细报告生成，适用于企业安全运营和持续漏洞管理。</description>
     </item>
     <item>
       <title>macOS 下载汇总 (系统、应用和教程)</title>
-      <link>https://sysin.org/blog/macos/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/macos/</guid>
+      <link>https://sysin.cn/blog/macos/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/macos/</guid>
       <pubDate>Tue, 01 Dec 2026 01:01:00 GMT</pubDate>
       <description>精心优化，体验感愉悦升华。了解 macOS，探索 Apple 为 Mac 打造的桌面操作系统，及其强大的功能、性能和安全性。</description>
     </item>
     <item>
       <title>NetApp ONTAP Select 9.19.1 - 软件定义的存储</title>
-      <link>https://sysin.org/blog/netapp-ontap-select-9/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/netapp-ontap-select-9/</guid>
+      <link>https://sysin.cn/blog/netapp-ontap-select-9/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/netapp-ontap-select-9/</guid>
       <pubDate>Mon, 30 Nov 2026 01:28:12 GMT</pubDate>
       <description>NetApp ONTAP Select 软件定义的存储虚拟设备将云的敏捷性和精细容量扩展优势与内部部署存储的灵活性、故障恢复能力和数据定位融为一体。</description>
     </item>
     <item>
       <title>VMware vDefend and Avi Conversion Tool (vACT) 3.2.0 - 迁移工具</title>
-      <link>https://sysin.org/blog/vmware-vact-3/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vmware-vact-3/</guid>
+      <link>https://sysin.cn/blog/vmware-vact-3/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/vmware-vact-3/</guid>
       <pubDate>Fri, 27 Nov 2026 01:05:18 GMT</pubDate>
       <description>vDefend and Avi Conversion Tool（vACT）是一款自动化迁移实用工具，通过将传统或第三方负载均衡器配置转换为 VMware Avi Load Balancer 对象，并将第三方安全数据转换为原生 vDefend 分布式防火墙策略，从而减少手动重新配置的工作量。</description>
     </item>
     <item>
       <title>Proxmox VE 9.3 发布 - 开源虚拟化管理平台</title>
-      <link>https://sysin.org/blog/proxmox-ve-9/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/proxmox-ve-9/</guid>
+      <link>https://sysin.cn/blog/proxmox-ve-9/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/proxmox-ve-9/</guid>
       <pubDate>Thu, 26 Nov 2026 01:08:00 GMT</pubDate>
       <description>Proxmox Virtual Environment 9.3 是其面向企业级虚拟化的集成开源平台的最新版本。此版本重点简化了集群范围内的 SAN 和多路径配置，通过唯一的客户机身份标识，确保在迁移和备份过程中能够可靠地跟踪客户机系统。</description>
     </item>
     <item>
       <title>Proxmox VE on arm64 9.3 发布 - arm64 架构开源虚拟化管理平台</title>
-      <link>https://sysin.org/blog/proxmox-ve-arm-9/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/proxmox-ve-arm-9/</guid>
+      <link>https://sysin.cn/blog/proxmox-ve-arm-9/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/proxmox-ve-arm-9/</guid>
       <pubDate>Thu, 26 Nov 2026 01:08:00 GMT</pubDate>
       <description>面向 arm64 的 Proxmox VE 9 与 x86-64 版本共享相同的代码库、软件包仓库以及发布生命周期。该版本基于 Debian 13.8 “Trixie” 构建，默认采用稳定版 Linux 内核 7.0，并搭载相同版本的底层核心技术。</description>
     </item>
     <item>
       <title>VMware Avi Load Balancer 32.1.5 发布 - 云计算负载均衡</title>
-      <link>https://sysin.org/blog/vmware-avi-load-balancer-32/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vmware-avi-load-balancer-32/</guid>
+      <link>https://sysin.cn/blog/vmware-avi-load-balancer-32/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/vmware-avi-load-balancer-32/</guid>
       <pubDate>Wed, 25 Nov 2026 01:21:00 GMT</pubDate>
       <description>VMware Avi Load Balancer 32 增强 L4/L7 负载均衡、GSLB、应用可观测性、容器 Ingress 与 WAF 能力，并优化 Service Engine 数据面性能、流量策略及云平台集成，为现代应用提供可扩展的应用交付基础设施。</description>
     </item>
     <item>
       <title>Adobe Lightroom 10.0 - 照片编辑与管理软件</title>
-      <link>https://sysin.org/blog/adobe-lightroom/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/adobe-lightroom/</guid>
+      <link>https://sysin.cn/blog/adobe-lightroom/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/adobe-lightroom/</guid>
       <pubDate>Wed, 25 Nov 2026 01:12:10 GMT</pubDate>
       <description>Adobe Lightroom 是一款用于照片编辑、整理、存储和分享的云端摄影服务，支持在桌面端、移动设备和网页端使用。</description>
     </item>
     <item>
       <title>VMware NSX 9.1.2 发布 - 新一代网络安全虚拟化平台</title>
-      <link>https://sysin.org/blog/vmware-nsx-9/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vmware-nsx-9/</guid>
+      <link>https://sysin.cn/blog/vmware-nsx-9/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/vmware-nsx-9/</guid>
       <pubDate>Wed, 25 Nov 2026 01:09:08 GMT</pubDate>
       <description>VMware NSX 9 是面向现代私有云的数据中心网络与安全平台，通过软件定义网络、微分段、安全策略和自动化运维能力，为 VMware Cloud Foundation 环境提供高性能、可扩展的网络虚拟化与安全防护。</description>
     </item>
     <item>
       <title>VCF Protection and Recovery 9.1.2 发布 - 业务连续性与灾难恢复解决方案</title>
-      <link>https://sysin.org/blog/vcf-protection-and-recovery-9/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vcf-protection-and-recovery-9/</guid>
+      <link>https://sysin.cn/blog/vcf-protection-and-recovery-9/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/vcf-protection-and-recovery-9/</guid>
       <pubDate>Tue, 24 Nov 2026 07:10:10 GMT</pubDate>
       <description>VCF Protection and recovery 为 VMware Cloud Foundation（VCF）工作负载提供强大的保护与恢复能力。您可以在 VCF 环境中保护应用程序和数据免受现代勒索软件及其他灾难的影响，以满足不断变化的业务需求。</description>
     </item>
     <item>
       <title>VCF Networking (NSX) 9.1.2 发布 - 云计算网络服务</title>
-      <link>https://sysin.org/blog/vcf-networking-9/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vcf-networking-9/</guid>
+      <link>https://sysin.cn/blog/vcf-networking-9/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/vcf-networking-9/</guid>
       <pubDate>Tue, 24 Nov 2026 07:09:39 GMT</pubDate>
       <description><![CDATA[<p>请访问原文链接：<a href="/blog/vmware-nsx-9/?utm_source=rss" title="VMware NSX 9.1.2 发布 - 新一代网络安全虚拟化平台">VMware NSX 9.1.2 发布 - 新一代网络安全虚拟化平台</a> 查看最新版。]]></description>
     </item>
     <item>
       <title>VCF Automation 9.1.2 发布 - 云计算自动化</title>
-      <link>https://sysin.org/blog/vcf-automation-9/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vcf-automation-9/</guid>
+      <link>https://sysin.cn/blog/vcf-automation-9/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/vcf-automation-9/</guid>
       <pubDate>Tue, 24 Nov 2026 07:09:29 GMT</pubDate>
       <description><![CDATA[<p>请访问原文链接：<a href="/blog/vmware-cloud-foundation-automation-9/?utm_source=rss" title="VMware Cloud Foundation Automation 9.1.1 - 私有云自动化平台">VMware Cloud Foundation Automation 9.1.1 - 私有云自动化平台</a> 查看最新版。]]></description>
     </item>
     <item>
       <title>VCF Operations 9.1.2 发布 - 云计算运维管理</title>
-      <link>https://sysin.org/blog/vcf-operations-9/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vcf-operations-9/</guid>
+      <link>https://sysin.cn/blog/vcf-operations-9/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/vcf-operations-9/</guid>
       <pubDate>Tue, 24 Nov 2026 07:09:19 GMT</pubDate>
       <description><![CDATA[<p>请访问原文链接：<a href="/blog/vmware-cloud-foundation-operations-9/?utm_source=rss" title="VMware Cloud Foundation Operations 9.1.1 - 私有云运维管理">VMware Cloud Foundation Operations 9.1.1 - 私有云运维管理</a> 查看最新版。]]></description>
     </item>
     <item>
       <title>VCF 9.1.2 发布 - 云计算管理平台</title>
-      <link>https://sysin.org/blog/vcf-9/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vcf-9/</guid>
+      <link>https://sysin.cn/blog/vcf-9/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/vcf-9/</guid>
       <pubDate>Tue, 24 Nov 2026 07:09:01 GMT</pubDate>
       <description><![CDATA[<p>请访问原文链接：<a href="/blog/vmware-cloud-foundation-9/?utm_source=rss" title="VMware Cloud Foundation 9.1.1 Offline Depot 下载 - 领先的多云平台">VMware Cloud Foundation 9.1.1 Offline Depot 下载 - 领先的多云平台</a> 查看最新版。]]></description>
     </item>
     <item>
       <title>Qt Creator 21 (macOS, Linux, Windows) - Qt、QML 与 C++ 的 跨平台 IDE</title>
-      <link>https://sysin.org/blog/qt-creator/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/qt-creator/</guid>
+      <link>https://sysin.cn/blog/qt-creator/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/qt-creator/</guid>
       <pubDate>Tue, 24 Nov 2026 01:29:18 GMT</pubDate>
       <description>Qt Creator 是最适合 Qt 的集成开发环境（IDE）。Qt Creator IDE 提供覆盖完整开发周期的跨平台工具，帮助你快速上手、高效协作，并持续交付高质量成果。</description>
     </item>
     <item>
       <title>Metasploit Pro 5.1.1-2026112301 (Linux, Windows) - 专业渗透测试框架</title>
-      <link>https://sysin.org/blog/metasploit-pro-5/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/metasploit-pro-5/</guid>
+      <link>https://sysin.cn/blog/metasploit-pro-5/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/metasploit-pro-5/</guid>
       <pubDate>Tue, 24 Nov 2026 01:05:50 GMT</pubDate>
       <description>Metasploit Pro 5.1 新增了适用于 HTTP Meterpreter Payload 的流量伪装（Evasion）能力、服务层级关系跟踪支持、更深入且交互性更强的网络拓扑视图，并持续推进现代化、一致性的用户界面体验。本次发布基于 Metasploit Framework 6.5。</description>
     </item>
     <item>
       <title>Elasticsearch 9.6 (macOS, Linux, Windows) - 搜索、分析与人工智能平台</title>
-      <link>https://sysin.org/blog/elastic-9/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/elastic-9/</guid>
+      <link>https://sysin.cn/blog/elastic-9/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/elastic-9/</guid>
       <pubDate>Tue, 24 Nov 2026 01:03:09 GMT</pubDate>
       <description>Elasticsearch 是一种开源的分布式搜索与分析引擎，旨在提供极高的性能、可扩展性以及适用于人工智能应用的解决方案。作为检索平台，它能够实时存储结构化数据、非结构化数据以及向量数据，从而实现快速的混合搜索和向量搜索功能。</description>
     </item>
     <item>
       <title>Apple Pixelmator Pro 5.0 - 专业图像编辑工具</title>
-      <link>https://sysin.org/blog/pixelmator-pro-5/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/pixelmator-pro-5/</guid>
+      <link>https://sysin.cn/blog/pixelmator-pro-5/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/pixelmator-pro-5/</guid>
       <pubDate>Mon, 23 Nov 2026 02:16:08 GMT</pubDate>
       <description>Pixelmator Pro 5.0 是 Apple 创作坊的一部分，后者是 Apple 打造的一整套出色的强大创意 App，可助你将灵感变为现实。Pixelmator Pro 为你提供了打造设计、编辑照片、绘制插图、创作数字绘画和尽情挥洒创意所需的一切。</description>
     </item>
     <item>
       <title>Windows Server 2025 中文版、英文版下载 (2026 年 11 月更新)</title>
-      <link>https://sysin.org/blog/windows-server-2025/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/windows-server-2025/</guid>
+      <link>https://sysin.cn/blog/windows-server-2025/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/windows-server-2025/</guid>
       <pubDate>Mon, 23 Nov 2026 01:15:05 GMT</pubDate>
       <description>Windows Server 2025 让您为将来做好准备，同时提供目前所需的安全性、性能和灵活性。通过更轻松的网络连接、更快的存储和满足您需求的混合云功能提高工作效率。凭借前瞻性的安全性和 AI 就绪型计算，领先于未来的发展。</description>
     </item>
     <item>
       <title>Windows Server 2022 中文版、英文版下载 (2026 年 11 月更新)</title>
-      <link>https://sysin.org/blog/windows-server-2022/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/windows-server-2022/</guid>
+      <link>https://sysin.cn/blog/windows-server-2022/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/windows-server-2022/</guid>
       <pubDate>Mon, 23 Nov 2026 01:12:22 GMT</pubDate>
       <description>Windows Server 2022 在三个关键主题上带来了许多创新，采用先进的多层安全机制、Azure 混合功能以及灵活的应用程序平台。</description>
     </item>
     <item>
       <title>Windows 11 绕过 TPM 方法总结，通用免 TPM 映像下载 (2026 年 11 月更新)</title>
-      <link>https://sysin.org/blog/windows-11-no-tpm/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/windows-11-no-tpm/</guid>
+      <link>https://sysin.cn/blog/windows-11-no-tpm/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/windows-11-no-tpm/</guid>
       <pubDate>Mon, 23 Nov 2026 01:11:11 GMT</pubDate>
       <description>提供 Windows 11 最新简体中文 ISO 映像下载，支持虚拟机、Mac 电脑及不满足 TPM 要求的旧电脑。</description>
     </item>
     <item>
       <title>Windows 11 26H2 | 26H1 | 25H2 中文版、英文版 (2026 年 11 月更新)</title>
-      <link>https://sysin.org/blog/windows-11/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/windows-11/</guid>
+      <link>https://sysin.cn/blog/windows-11/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/windows-11/</guid>
       <pubDate>Mon, 23 Nov 2026 01:11:00 GMT</pubDate>
       <description>Windows 11 提供一个让人平静而富有创意的空间，全新体验引导您全力追逐热爱。从焕然一新的开始菜单，到与您关心的人、关注的消息、游戏和内容建立连接的新方式，Windows 11 提供了一个场所，让您得以自由地思索、表达和创造。</description>
     </item>
     <item>
       <title>Debian 13.8 Trixie 发布 - 通用操作系统</title>
-      <link>https://sysin.org/blog/debian-13/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/debian-13/</guid>
+      <link>https://sysin.cn/blog/debian-13/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/debian-13/</guid>
       <pubDate>Sun, 22 Nov 2026 01:12:13 GMT</pubDate>
       <description>2026 年 11 月 21 日，Debian 13.8 “Trixie” 发布，包含多项错误修复和安全更新。此次点版本发布主要增加了针对安全问题的修复，以及少量针对严重问题的调整。</description>
     </item>
     <item>
       <title>Windows Server 2028 OVF - VMware 虚拟机模板</title>
-      <link>https://sysin.org/blog/windows-server-2028-ovf/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/windows-server-2028-ovf/</guid>
+      <link>https://sysin.cn/blog/windows-server-2028-ovf/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/windows-server-2028-ovf/</guid>
       <pubDate>Fri, 20 Nov 2026 01:18:28 GMT</pubDate>
       <description>Windows Server 2028 Datacenter OVF for VMware ESXi/Workstation/Fusion, released 2027 (sysin)</description>
     </item>
     <item>
       <title>Windows Server 2028 公共预览版现已发布</title>
-      <link>https://sysin.org/blog/windows-server-2028/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/windows-server-2028/</guid>
+      <link>https://sysin.cn/blog/windows-server-2028/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/windows-server-2028/</guid>
       <pubDate>Fri, 20 Nov 2026 01:18:08 GMT</pubDate>
       <description>Windows Server 2028 新增本地 AI 推理支持，升级服务器安全防护与 NVMe 存储性能，引入 Intune 统一管理，并增强虚拟化管理、自动证书管理及后量子密码学支持。</description>
     </item>
