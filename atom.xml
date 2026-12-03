@@ -138,12 +138,12 @@
     <summary type="html">vDefend and Avi Conversion Tool（vACT）是一款自动化迁移实用工具，通过将传统或第三方负载均衡器配置转换为 VMware Avi Load Balancer 对象，并将第三方安全数据转换为原生 vDefend 分布式防火墙策略，从而减少手动重新配置的工作量。</summary>
   </entry>
   <entry>
-    <title>Cisco Modeling Labs (CML) 2.10.1 - 网络仿真工具</title>
+    <title>Cisco Modeling Labs (CML) 2.11 - 网络仿真工具</title>
     <link href="https://sysin.org/blog/cisco-modeling-labs-2/?utm_source=atom"/>
     <id>https://sysin.org/blog/cisco-modeling-labs-2/</id>
     <published>2026-11-26T01:12:45.000Z</published>
-    <updated>2026-12-03T07:10:05.325Z</updated>
-    <summary type="html">Cisco Modeling Labs（CML）2.10 新增 Model Context Protocol（MCP）Server AI 集成、数据包捕获流式传输、实验室自动启动和节点分阶段启动，并加入 XRd、Meraki vMX、Snort3 与 Wireless 参考镜像，同时支持自定义节点图标及 RADIUS 身份认证。</summary>
+    <updated>2026-12-03T07:18:20.848Z</updated>
+    <summary type="html">Cisco Modeling Labs 是思科用于网络仿真的首要平台。凭借易于使用的 HTML5 UI 和全面的 API，思科建模实验室使设计、测试、故障排除和学习变得有趣。</summary>
   </entry>
   <entry>
     <title>Proxmox VE 9.3 发布 - 开源虚拟化管理平台</title>
