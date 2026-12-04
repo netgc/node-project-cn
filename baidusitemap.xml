@@ -1,15 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://sysin.org/blog/vmware-vcenter-9/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/vmware-esxi-9/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://sysin.org/blog/proxmox-backup-server/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://sysin.org/blog/vmware-esxi-8-u3-oem/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/vmware-esxi-9/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
@@ -234,10 +238,6 @@
   </url>
   <url>
     <loc>https://sysin.org/blog/vmware-vsphere-9/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/vmware-vcenter-9/</loc>
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
