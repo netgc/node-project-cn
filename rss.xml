@@ -4,223 +4,223 @@
   xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>sysin</title>
-    <link>https://sysin.cn/</link>
+    <link>https://sysin.org/</link>
     <image>
-      <url>https://sysin.cn/img/favicon.png</url>
+      <url>https://sysin.org/img/favicon.png</url>
       <title>sysin</title>
-      <link>https://sysin.cn/</link>
+      <link>https://sysin.org/</link>
     </image>
-    <atom:link href="https://sysin.cn/rss.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://sysin.org/rss.xml" rel="self" type="application/rss+xml"/>
     <description>专注于操作系统级和 IT 专业类软件产品分享和技术研究</description>
     <pubDate>Fri, 04 Dec 2026 02:34:32 GMT</pubDate>
     <generator>sysin.org</generator>
     <item>
       <title>Wireshark 5.0 for Linux, macOS, Windows - 网络协议分析器</title>
-      <link>https://sysin.cn/blog/wireshark-5/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/wireshark-5/</guid>
+      <link>https://sysin.org/blog/wireshark-5/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/wireshark-5/</guid>
       <pubDate>Fri, 04 Dec 2026 01:10:58 GMT</pubDate>
       <description>Wireshark 是开源网络协议分析工具，支持实时抓包和离线分析，提供丰富的协议解析、过滤、流量分析和故障诊断功能，可用于网络排障、安全分析和通信协议研究。</description>
     </item>
     <item>
       <title>FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件</title>
-      <link>https://sysin.cn/blog/freecad/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/freecad/</guid>
+      <link>https://sysin.org/blog/freecad/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/freecad/</guid>
       <pubDate>Fri, 04 Dec 2026 01:01:10 GMT</pubDate>
       <description><![CDATA[<p>请访问原文链接：<a href="/blog/freecad/?utm_source=rss" title="FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件">FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件</a> 查看最新版。]]></description>
     </item>
     <item>
       <title>Veeam Data Platform 13.2 - 数据保护和管理解决方案</title>
-      <link>https://sysin.cn/blog/veeam-data-platform/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/veeam-data-platform/</guid>
+      <link>https://sysin.org/blog/veeam-data-platform/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/veeam-data-platform/</guid>
       <pubDate>Thu, 03 Dec 2026 01:20:07 GMT</pubDate>
       <description>Veeam Data Platform 13 是企业级数据保护平台，集成备份恢复、监控分析与灾难恢复编排能力，支持 VMware、Hyper-V、物理服务器、云平台、NAS 及企业应用等工作负载，提供统一的数据保护、勒索软件防护、安全恢复及运维管理解决方案。</description>
     </item>
     <item>
       <title>Veeam Recovery Orchestrator 13.2 (Windows) - 恢复编排与合规管理</title>
-      <link>https://sysin.cn/blog/veeam-recovery-orchestrator-13/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/veeam-recovery-orchestrator-13/</guid>
+      <link>https://sysin.org/blog/veeam-recovery-orchestrator-13/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/veeam-recovery-orchestrator-13/</guid>
       <pubDate>Thu, 03 Dec 2026 01:20:02 GMT</pubDate>
       <description>Veeam Recovery Orchestrator 13 是一款企业级灾难恢复编排与自动化平台，支持 Veeam Backup &amp; Replication 副本、备份及 CDP 策略的统一编排与管理，提供自动化恢复计划、灾难恢复演练、恢复验证、依赖关系编排、文档生成及合规审计等功能。</description>
     </item>
     <item>
       <title>Veeam ONE 13.2 (Windows) - 数据保护的可观测性和智能洞察</title>
-      <link>https://sysin.cn/blog/veeam-one-13/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/veeam-one-13/</guid>
+      <link>https://sysin.org/blog/veeam-one-13/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/veeam-one-13/</guid>
       <pubDate>Thu, 03 Dec 2026 01:20:01 GMT</pubDate>
       <description>Veeam ONE 13 是企业级监控与分析平台，支持 Veeam Backup &amp; Replication、VMware vSphere、Microsoft Hyper-V 等环境的统一监控与管理，提供实时性能监控、智能告警、容量规划、报表分析及基础设施健康检查。</description>
     </item>
     <item>
       <title>Veeam Backup &amp; Replication 13.2 (Windows | VMware | Hyper-V) - 备份与恢复</title>
-      <link>https://sysin.cn/blog/veeam-backup-13/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/veeam-backup-13/</guid>
+      <link>https://sysin.org/blog/veeam-backup-13/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/veeam-backup-13/</guid>
       <pubDate>Thu, 03 Dec 2026 01:20:00 GMT</pubDate>
       <description>Veeam Backup &amp; Replication 13 是企业级数据备份与灾难恢复平台，支持 VMware、Hyper-V、物理服务器、云平台及企业应用的统一备份与恢复，提供镜像级备份、CDP、复制、不可变备份、快速恢复及勒索软件防护等功能。</description>
     </item>
     <item>
       <title>DBeaver 26.2 Multilingual (macOS, Linux, Windows) - 通用数据库工具</title>
-      <link>https://sysin.cn/blog/dbeaver/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/dbeaver/</guid>
+      <link>https://sysin.org/blog/dbeaver/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/dbeaver/</guid>
       <pubDate>Thu, 03 Dec 2026 01:18:50 GMT</pubDate>
       <description>DBeaver 26 是一款跨平台通用数据库管理工具，支持数百种 SQL、NoSQL 和云数据库，提供 SQL 编辑、数据浏览、数据库管理、数据迁移、分析和报表等功能，满足开发、管理与数据分析等专业需求。</description>
     </item>
     <item>
       <title>Proxmox Datacenter Manager 1.2 - 集中管理 Proxmox 虚拟化环境</title>
-      <link>https://sysin.cn/blog/proxmox-datacenter-manager/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/proxmox-datacenter-manager/</guid>
+      <link>https://sysin.org/blog/proxmox-datacenter-manager/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/proxmox-datacenter-manager/</guid>
       <pubDate>Thu, 03 Dec 2026 01:11:01 GMT</pubDate>
       <description><![CDATA[<p>请访问原文链接：<a href="/blog/proxmox-datacenter-manager/?utm_source=rss" title="Proxmox Datacenter Manager 1.2 - 集中管理 Proxmox 虚拟化环境">Proxmox Datacenter Manager 1.2 - 集中管理 Proxmox 虚拟化环境</a> 查看最新版。]]></description>
     </item>
     <item>
       <title>WPS Office for Mac 2026 冬季更新 12.1.29697 - 写作、表格、PPT 和 PDF 编辑</title>
-      <link>https://sysin.cn/blog/wps-for-mac/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/wps-for-mac/</guid>
+      <link>https://sysin.org/blog/wps-for-mac/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/wps-for-mac/</guid>
       <pubDate>Wed, 02 Dec 2026 01:32:08 GMT</pubDate>
       <description>WPS Office for Mac 是一款适用于 macOS 的免费办公软件，提供文字、表格、演示和 PDF 编辑功能，全面兼容 Microsoft Office 文件格式，支持云同步与跨平台办公。</description>
     </item>
     <item>
       <title>Cisco IOS XRd vRouter 26.2.2 - 容器化的 IOS XR 操作系统</title>
-      <link>https://sysin.cn/blog/cisco-ios-xrd/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/cisco-ios-xrd/</guid>
+      <link>https://sysin.org/blog/cisco-ios-xrd/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/cisco-ios-xrd/</guid>
       <pubDate>Wed, 02 Dec 2026 01:26:22 GMT</pubDate>
       <description>XRd 是一种容器化的 XR 操作系统，可以部署在任何类型的本地基础设施或公有云基础设施上。XRd 将业界领先的路由协议栈带入云环境，提供一致的 XR 使用体验。</description>
     </item>
     <item>
       <title>SonicWall NSv SonicOSX 8.2.3 - 面向虚拟化和云环境的下一代防火墙</title>
-      <link>https://sysin.cn/blog/sonicwall-nsv/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/sonicwall-nsv/</guid>
+      <link>https://sysin.org/blog/sonicwall-nsv/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/sonicwall-nsv/</guid>
       <pubDate>Wed, 02 Dec 2026 01:15:00 GMT</pubDate>
       <description>SonicWall NSv 是一款基于软件的下一代防火墙（NGFW），以虚拟机（VM）或云实例的形式交付。所有型号均支持 VMware ESXi、Microsoft Hyper-V、KVM、AWS 和 Azure；Gen 8 新增了对 Proxmox 的支持。</description>
     </item>
     <item>
       <title>NAKIVO Backup &amp; Replication 11.3 - 备份、勒索软件防护与灾难恢复</title>
-      <link>https://sysin.cn/blog/nakivo-backup-11/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/nakivo-backup-11/</guid>
+      <link>https://sysin.org/blog/nakivo-backup-11/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/nakivo-backup-11/</guid>
       <pubDate>Tue, 01 Dec 2026 01:11:11 GMT</pubDate>
       <description>NAKIVO Backup &amp; Replication 11.3 发布，VMware 到 Proxmox VE 的迁移、勒索软件检测、Proxmox 灾难恢复功能扩展，以及更广泛的平台支持。</description>
     </item>
     <item>
       <title>Linux 产品链接汇总</title>
-      <link>https://sysin.cn/blog/linux/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/linux/</guid>
+      <link>https://sysin.org/blog/linux/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/linux/</guid>
       <pubDate>Tue, 01 Dec 2026 01:06:00 GMT</pubDate>
       <description>Linux 是构建现代计算世界的开放操作系统内核。源于开放，生于协作，共同塑造更加开放、自由而美好的计算世界。</description>
     </item>
     <item>
       <title>VMware 产品下载汇总</title>
-      <link>https://sysin.cn/blog/vmware/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/vmware/</guid>
+      <link>https://sysin.org/blog/vmware/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/vmware/</guid>
       <pubDate>Tue, 01 Dec 2026 01:02:00 GMT</pubDate>
       <description>VMware 面向现代数据中心构建虚拟化与软件定义基础设施，以软件的方式统一计算、网络与存储。</description>
     </item>
     <item>
       <title>Nexpose 8.70 for Linux &amp; Windows - 漏洞扫描</title>
-      <link>https://sysin.cn/blog/nexpose/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/nexpose/</guid>
+      <link>https://sysin.org/blog/nexpose/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/nexpose/</guid>
       <pubDate>Tue, 01 Dec 2026 01:01:05 GMT</pubDate>
       <description>Rapid7 Nexpose 是一款专业的漏洞扫描与漏洞管理软件，支持自动化资产发现、漏洞检测、风险优先级分析、合规审计及详细报告生成，适用于企业安全运营和持续漏洞管理。</description>
     </item>
     <item>
       <title>macOS 下载汇总 (系统、应用和教程)</title>
-      <link>https://sysin.cn/blog/macos/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/macos/</guid>
+      <link>https://sysin.org/blog/macos/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/macos/</guid>
       <pubDate>Tue, 01 Dec 2026 01:01:00 GMT</pubDate>
       <description>精心优化，体验感愉悦升华。了解 macOS，探索 Apple 为 Mac 打造的桌面操作系统，及其强大的功能、性能和安全性。</description>
     </item>
     <item>
       <title>NetApp ONTAP Select 9.19.1 - 软件定义的存储</title>
-      <link>https://sysin.cn/blog/netapp-ontap-select-9/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/netapp-ontap-select-9/</guid>
+      <link>https://sysin.org/blog/netapp-ontap-select-9/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/netapp-ontap-select-9/</guid>
       <pubDate>Mon, 30 Nov 2026 01:28:12 GMT</pubDate>
       <description>NetApp ONTAP Select 软件定义的存储虚拟设备将云的敏捷性和精细容量扩展优势与内部部署存储的灵活性、故障恢复能力和数据定位融为一体。</description>
     </item>
     <item>
       <title>VMware vDefend and Avi Conversion Tool (vACT) 3.2.0 - 迁移工具</title>
-      <link>https://sysin.cn/blog/vmware-vact-3/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/vmware-vact-3/</guid>
+      <link>https://sysin.org/blog/vmware-vact-3/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/vmware-vact-3/</guid>
       <pubDate>Fri, 27 Nov 2026 01:05:18 GMT</pubDate>
       <description>vDefend and Avi Conversion Tool（vACT）是一款自动化迁移实用工具，通过将传统或第三方负载均衡器配置转换为 VMware Avi Load Balancer 对象，并将第三方安全数据转换为原生 vDefend 分布式防火墙策略，从而减少手动重新配置的工作量。</description>
     </item>
     <item>
       <title>Cisco Modeling Labs (CML) 2.11 - 网络仿真工具</title>
-      <link>https://sysin.cn/blog/cisco-modeling-labs-2/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/cisco-modeling-labs-2/</guid>
+      <link>https://sysin.org/blog/cisco-modeling-labs-2/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/cisco-modeling-labs-2/</guid>
       <pubDate>Thu, 26 Nov 2026 01:12:45 GMT</pubDate>
       <description>Cisco Modeling Labs 是思科用于网络仿真的首要平台。凭借易于使用的 HTML5 UI 和全面的 API，思科建模实验室使设计、测试、故障排除和学习变得有趣。</description>
     </item>
     <item>
       <title>Proxmox VE 9.3 发布 - 开源虚拟化管理平台</title>
-      <link>https://sysin.cn/blog/proxmox-ve-9/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/proxmox-ve-9/</guid>
+      <link>https://sysin.org/blog/proxmox-ve-9/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/proxmox-ve-9/</guid>
       <pubDate>Thu, 26 Nov 2026 01:08:00 GMT</pubDate>
       <description>Proxmox Virtual Environment 9.3 是其面向企业级虚拟化的集成开源平台的最新版本。此版本重点简化了集群范围内的 SAN 和多路径配置，通过唯一的客户机身份标识，确保在迁移和备份过程中能够可靠地跟踪客户机系统。</description>
     </item>
     <item>
       <title>Proxmox VE on arm64 9.3 发布 - arm64 架构开源虚拟化管理平台</title>
-      <link>https://sysin.cn/blog/proxmox-ve-arm-9/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/proxmox-ve-arm-9/</guid>
+      <link>https://sysin.org/blog/proxmox-ve-arm-9/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/proxmox-ve-arm-9/</guid>
       <pubDate>Thu, 26 Nov 2026 01:08:00 GMT</pubDate>
       <description>面向 arm64 的 Proxmox VE 9 与 x86-64 版本共享相同的代码库、软件包仓库以及发布生命周期。该版本基于 Debian 13.8 “Trixie” 构建，默认采用稳定版 Linux 内核 7.0，并搭载相同版本的底层核心技术。</description>
     </item>
     <item>
       <title>VMware Avi Load Balancer 32.1.5 发布 - 云计算负载均衡</title>
-      <link>https://sysin.cn/blog/vmware-avi-load-balancer-32/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/vmware-avi-load-balancer-32/</guid>
+      <link>https://sysin.org/blog/vmware-avi-load-balancer-32/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/vmware-avi-load-balancer-32/</guid>
       <pubDate>Wed, 25 Nov 2026 01:21:00 GMT</pubDate>
       <description>VMware Avi Load Balancer 32 增强 L4/L7 负载均衡、GSLB、应用可观测性、容器 Ingress 与 WAF 能力，并优化 Service Engine 数据面性能、流量策略及云平台集成，为现代应用提供可扩展的应用交付基础设施。</description>
     </item>
     <item>
       <title>VMware NSX 9.1.2 发布 - 新一代网络安全虚拟化平台</title>
-      <link>https://sysin.cn/blog/vmware-nsx-9/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/vmware-nsx-9/</guid>
+      <link>https://sysin.org/blog/vmware-nsx-9/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/vmware-nsx-9/</guid>
       <pubDate>Wed, 25 Nov 2026 01:19:08 GMT</pubDate>
       <description>VMware NSX 9 是面向现代私有云的数据中心网络与安全平台，通过软件定义网络、微分段、安全策略和自动化运维能力，为 VMware Cloud Foundation 环境提供高性能、可扩展的网络虚拟化与安全防护。</description>
     </item>
     <item>
       <title>VMware Cloud Foundation 9.1.2 Offline Depot 下载 - 领先的多云平台</title>
-      <link>https://sysin.cn/blog/vmware-cloud-foundation-9/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/vmware-cloud-foundation-9/</guid>
+      <link>https://sysin.org/blog/vmware-cloud-foundation-9/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/vmware-cloud-foundation-9/</guid>
       <pubDate>Wed, 25 Nov 2026 01:15:38 GMT</pubDate>
       <description>VMware Cloud Foundation 是一个统一的私有云平台，将公有云的规模与敏捷性与私有云的安全性与高性能相结合，从而提升生产力并降低总体拥有成本（TCO）。该平台通过在所有终端上集成企业级计算、网络、存储、管理和安全功能，实现基础架构的现代化。</description>
     </item>
     <item>
       <title>VMware Cloud Foundation Operations HCX 9.1.2 - 跨云工作负载迁移和互通</title>
-      <link>https://sysin.cn/blog/vmware-hcx-9/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/vmware-hcx-9/</guid>
+      <link>https://sysin.org/blog/vmware-hcx-9/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/vmware-hcx-9/</guid>
       <pubDate>Wed, 25 Nov 2026 01:15:29 GMT</pubDate>
       <description>VMware Cloud Foundation Operations HCX 可以简化工作负载迁移、负载再平衡和数据中心与云之间的业务连续性。</description>
     </item>
     <item>
       <title>VMware Cloud Foundation Operations for Networks 9.1.2 - 云网络监控与分析</title>
-      <link>https://sysin.cn/blog/vmware-cloud-foundation-operations-for-networks-9/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/vmware-cloud-foundation-operations-for-networks-9/</guid>
+      <link>https://sysin.org/blog/vmware-cloud-foundation-operations-for-networks-9/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/vmware-cloud-foundation-operations-for-networks-9/</guid>
       <pubDate>Wed, 25 Nov 2026 01:15:21 GMT</pubDate>
       <description>VCF Operations for Networks 用于监控、发现并分析网络，以提升应用性能，实现高度优化、可用且可扩展的 VMware Cloud Foundation 网络基础架构。</description>
     </item>
     <item>
       <title>VMware Cloud Foundation Operations 9.1.2 - 私有云运维管理</title>
-      <link>https://sysin.cn/blog/vmware-cloud-foundation-operations-9/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/vmware-cloud-foundation-operations-9/</guid>
+      <link>https://sysin.org/blog/vmware-cloud-foundation-operations-9/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/vmware-cloud-foundation-operations-9/</guid>
       <pubDate>Wed, 25 Nov 2026 01:15:19 GMT</pubDate>
       <description>VCF Operations 为 VMware Cloud Foundation 启用主动的 IT 资源池（Fleet）、运维和安全管理。</description>
     </item>
     <item>
       <title>VMware Cloud Foundation Installer 9.1.2 - VCF 和 VVF 部署工具</title>
-      <link>https://sysin.cn/blog/vmware-vcf-installer-9/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/vmware-vcf-installer-9/</guid>
+      <link>https://sysin.org/blog/vmware-vcf-installer-9/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/vmware-vcf-installer-9/</guid>
       <pubDate>Wed, 25 Nov 2026 01:15:19 GMT</pubDate>
       <description>VCF Installer 是一个专用虚拟机，用于帮助用户规划、配置与部署 VCF 及 vSphere Foundation 组件。</description>
     </item>
     <item>
       <title>VMware Cloud Foundation Automation 9.1.2 - 私有云自动化平台</title>
-      <link>https://sysin.cn/blog/vmware-cloud-foundation-automation-9/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/vmware-cloud-foundation-automation-9/</guid>
+      <link>https://sysin.org/blog/vmware-cloud-foundation-automation-9/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/vmware-cloud-foundation-automation-9/</guid>
       <pubDate>Wed, 25 Nov 2026 01:15:18 GMT</pubDate>
       <description>VCF Automation 9 使 IT 团队和云服务提供商能够基于 vSphere Supervisor 平台，为应用团队交付自助式私有云。该自助式私有云内置丰富的云服务，支持部署虚拟机（VM）、Kubernetes、网络、存储卷、Secret Store、数据库、Harbor 容器镜像仓库、外部 DNS、证书以及 AI 工作负载。</description>
     </item>
     <item>
       <title>Adobe Lightroom 10.0 - 照片编辑与管理软件</title>
-      <link>https://sysin.cn/blog/adobe-lightroom/?utm_source=rss</link>
-      <guid>https://sysin.cn/blog/adobe-lightroom/</guid>
+      <link>https://sysin.org/blog/adobe-lightroom/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/adobe-lightroom/</guid>
       <pubDate>Wed, 25 Nov 2026 01:12:10 GMT</pubDate>
       <description>Adobe Lightroom 是一款用于照片编辑、整理、存储和分享的云端摄影服务，支持在桌面端、移动设备和网页端使用。</description>
     </item>
