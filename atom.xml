@@ -3,7 +3,7 @@
   <title>sysin</title><icon>https://sysin.org/img/favicon.png</icon><subtitle>SYStem INside | 软件技术</subtitle>
   <link href="https://sysin.org/atom.xml" rel="self"/>
   <link href="https://sysin.org/"/>
-  <updated>2026-12-04T06:24:09.017Z</updated>
+  <updated>2026-12-04T06:43:51.517Z</updated>
   <id>https://sysin.org/</id>
   <author>
     <name>sysin</name><email>e-mail_address</email>
@@ -14,16 +14,16 @@
     <link href="https://sysin.org/blog/omnissa-horizon-8-2603/?utm_source=atom"/>
     <id>https://sysin.org/blog/omnissa-horizon-8-2603/</id>
     <published>2026-12-04T01:26:03.000Z</published>
-    <updated>2026-12-04T06:24:09.017Z</updated>
+    <updated>2026-12-04T06:43:51.517Z</updated>
     <summary type="html"><![CDATA[<p>请访问原文链接：<a href="/blog/omnissa-horizon-8/?utm_source=atom" title="Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件">Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件</a> 查看最新版。]]></summary>
   </entry>
   <entry>
-    <title>Wireshark 5.0 for Linux, macOS, Windows - 网络协议分析器</title>
+    <title>Wireshark 5.0 for Linux, macOS, Windows - 开源网络协议分析器</title>
     <link href="https://sysin.org/blog/wireshark-5/?utm_source=atom"/>
     <id>https://sysin.org/blog/wireshark-5/</id>
     <published>2026-12-04T01:10:58.000Z</published>
-    <updated>2026-12-04T04:56:13.910Z</updated>
-    <summary type="html">Wireshark 是开源网络协议分析工具，支持实时抓包和离线分析，提供丰富的协议解析、过滤、流量分析和故障诊断功能，可用于网络排障、安全分析和通信协议研究。</summary>
+    <updated>2026-12-04T06:55:45.403Z</updated>
+    <summary type="html">Wireshark 是一款强大的开源网络协议分析工具，用户可以通过它捕获并交互式地浏览计算机网络中运行的流量，从而深入检查数百种协议。</summary>
   </entry>
   <entry>
     <title>FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件</title>
@@ -158,7 +158,7 @@
     <link href="https://sysin.org/blog/omnissa-horizon-8-2503/?utm_source=atom"/>
     <id>https://sysin.org/blog/omnissa-horizon-8-2503/</id>
     <published>2026-11-28T01:25:03.000Z</published>
-    <updated>2026-12-04T06:23:15.647Z</updated>
+    <updated>2026-12-04T06:43:48.056Z</updated>
     <summary type="html"><![CDATA[<p>请访问原文链接：<a href="/blog/omnissa-horizon-8/?utm_source=atom" title="Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件">Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件</a> 查看最新版。]]></summary>
   </entry>
   <entry>
@@ -166,7 +166,7 @@
     <link href="https://sysin.org/blog/omnissa-horizon-8-2609/?utm_source=atom"/>
     <id>https://sysin.org/blog/omnissa-horizon-8-2609/</id>
     <published>2026-11-27T01:26:09.000Z</published>
-    <updated>2026-12-04T06:25:08.514Z</updated>
+    <updated>2026-12-04T06:43:55.253Z</updated>
     <summary type="html"><![CDATA[<p>请访问原文链接：<a href="/blog/omnissa-horizon-8/?utm_source=atom" title="Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件">Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件</a> 查看最新版。]]></summary>
   </entry>
   <entry>
@@ -174,7 +174,7 @@
     <link href="https://sysin.org/blog/omnissa-horizon-8-2606/?utm_source=atom"/>
     <id>https://sysin.org/blog/omnissa-horizon-8-2606/</id>
     <published>2026-11-27T01:26:06.000Z</published>
-    <updated>2026-12-04T06:24:39.377Z</updated>
+    <updated>2026-12-04T06:43:53.387Z</updated>
     <summary type="html"><![CDATA[<p>请访问原文链接：<a href="/blog/omnissa-horizon-8/?utm_source=atom" title="Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件">Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件</a> 查看最新版。]]></summary>
   </entry>
   <entry>

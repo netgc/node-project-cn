@@ -1,9 +1,12 @@
-https://sysin.org/blog/vmware-esxi-9-sysin/
-https://sysin.org/blog/vmware-esxi-9-oem/
+https://sysin.org/blog/wireshark-5/
+https://sysin.org/blog/wireshark-4/
+https://sysin.org/blog/omnissa-horizon-8/
 https://sysin.org/blog/omnissa-horizon-8-2609/
 https://sysin.org/blog/omnissa-horizon-8-2606/
 https://sysin.org/blog/omnissa-horizon-8-2603/
 https://sysin.org/blog/omnissa-horizon-8-2503/
+https://sysin.org/blog/vmware-esxi-9-sysin/
+https://sysin.org/blog/vmware-esxi-9-oem/
 https://sysin.org/blog/omnissa-horizon-8-2512/
 https://sysin.org/blog/omnissa-horizon-8-2506/
 https://sysin.org/blog/omnissa-horizon-8-2412/
@@ -15,6 +18,3 @@ https://sysin.org/blog/vmware-horizon-8-2106/
 https://sysin.org/blog/vmware-horizon-8-2111/
 https://sysin.org/blog/vmware-horizon-8-2203/
 https://sysin.org/blog/vmware-horizon-8-2206/
-https://sysin.org/blog/vmware-horizon-8-2209/
-https://sysin.org/blog/vmware-horizon-8-2212/
-https://sysin.org/blog/vmware-horizon-8-2303/
