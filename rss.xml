@@ -12,8 +12,22 @@
     </image>
     <atom:link href="https://sysin.org/rss.xml" rel="self" type="application/rss+xml"/>
     <description>专注于操作系统级和 IT 专业类软件产品分享和技术研究</description>
-    <pubDate>Thu, 03 Dec 2026 07:02:33 GMT</pubDate>
+    <pubDate>Fri, 04 Dec 2026 02:34:32 GMT</pubDate>
     <generator>sysin.org</generator>
+    <item>
+      <title>Wireshark 5.0 for Linux, macOS, Windows - 网络协议分析器</title>
+      <link>https://sysin.org/blog/wireshark-5/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/wireshark-5/</guid>
+      <pubDate>Fri, 04 Dec 2026 01:10:58 GMT</pubDate>
+      <description>Wireshark 是开源网络协议分析工具，支持实时抓包和离线分析，提供丰富的协议解析、过滤、流量分析和故障诊断功能，可用于网络排障、安全分析和通信协议研究。</description>
+    </item>
+    <item>
+      <title>FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件</title>
+      <link>https://sysin.org/blog/freecad/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/freecad/</guid>
+      <pubDate>Fri, 04 Dec 2026 01:01:10 GMT</pubDate>
+      <description><![CDATA[<p>请访问原文链接：<a href="/blog/freecad/?utm_source=rss" title="FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件">FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件</a> 查看最新版。]]></description>
+    </item>
     <item>
       <title>Veeam Data Platform 13.2 - 数据保护和管理解决方案</title>
       <link>https://sysin.org/blog/veeam-data-platform/?utm_source=rss</link>
@@ -209,20 +223,6 @@
       <guid>https://sysin.org/blog/adobe-lightroom/</guid>
       <pubDate>Wed, 25 Nov 2026 01:12:10 GMT</pubDate>
       <description>Adobe Lightroom 是一款用于照片编辑、整理、存储和分享的云端摄影服务，支持在桌面端、移动设备和网页端使用。</description>
-    </item>
-    <item>
-      <title>VMware Protection and Recovery 9.1.2 发布 - 业务连续性与灾难恢复解决方案</title>
-      <link>https://sysin.org/blog/vmware-protection-and-recovery-9/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vmware-protection-and-recovery-9/</guid>
-      <pubDate>Wed, 25 Nov 2026 01:10:10 GMT</pubDate>
-      <description>VMware Protection and recovery 为 VMware Cloud Foundation（VCF）工作负载提供强大的保护与恢复能力。您可以在 VCF 环境中保护应用程序和数据免受现代勒索软件及其他灾难的影响，以满足不断变化的业务需求。</description>
-    </item>
-    <item>
-      <title>VMware vSphere Foundation 9.1.2 - 现代化企业级工作负载平台</title>
-      <link>https://sysin.org/blog/vmware-vsphere-foundation-9/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vmware-vsphere-foundation-9/</guid>
-      <pubDate>Wed, 25 Nov 2026 01:09:29 GMT</pubDate>
-      <description>VMware vSphere Foundation 是专为优化 IT 基础设施而设计的企业级工作负载平台，能够同时运行虚拟机和 Kubernetes 集群，并可用于部署超融合基础架构（HCI）。提供智能化运维管理，专为提升基础架构性能、可用性与效率而打造，并在统一平台中提供全面可视化与分析能力。</description>
     </item>
   </channel>
 </rss>
