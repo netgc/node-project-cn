@@ -1,5 +1,5 @@
-https://sysin.org/blog/vmware-vcenter-9/
 https://sysin.org/blog/vmware-esxi-9/
+https://sysin.org/blog/vmware-vcenter-9/
 https://sysin.org/blog/proxmox-backup-server/
 https://sysin.org/blog/vmware-esxi-8-u3-oem/
 https://sysin.org/blog/vmware-esxi-9-oem/
