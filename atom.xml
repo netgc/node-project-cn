@@ -22,7 +22,7 @@
     <link href="https://sysin.org/blog/metasploit-framework-6/?utm_source=atom"/>
     <id>https://sysin.org/blog/metasploit-framework-6/</id>
     <published>2026-12-08T01:21:00.000Z</published>
-    <updated>2026-12-08T02:49:50.056Z</updated>
+    <updated>2026-12-08T09:06:53.553Z</updated>
     <summary type="html">Metasploit 6.5 代表了该框架的一次重要演进，旨在提升现代安全测试中的易用性和真实性。从用户长期期待的 Malleable C2 Profiles 集成、全新的 MCP Server，到高级 NTLM Relay、增强版 Fetch Payload 工具，以及 MITRE ATT&amp;CK 标签引入，以支持越来越复杂和自动化的安全测试流程。</summary>
   </entry>
   <entry>

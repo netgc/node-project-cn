@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
+  <loc>https://sysin.org/blog/aid4mail/</loc>
+  <lastmod>2026-12-08</lastmod>
+</url>
+<url>
+  <loc>https://sysin.org/blog/affinity-3/</loc>
+  <lastmod>2026-12-08</lastmod>
+</url>
+<url>
+  <loc>https://sysin.org/blog/affinity-2/</loc>
+  <lastmod>2026-12-08</lastmod>
+</url>
+<url>
+  <loc>https://sysin.org/blog/adobe-premiere-elements/</loc>
+  <lastmod>2026-12-08</lastmod>
+</url>
+<url>
+  <loc>https://sysin.org/blog/metasploit-framework-6/</loc>
+  <lastmod>2026-12-08</lastmod>
+</url>
+<url>
   <loc>https://sysin.org/blog/ej-technologies-install4j/</loc>
   <lastmod>2026-12-08</lastmod>
 </url>
@@ -18,10 +38,6 @@
 </url>
 <url>
   <loc>https://sysin.org/blog/nexpose/</loc>
-  <lastmod>2026-12-08</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/metasploit-framework-6/</loc>
   <lastmod>2026-12-08</lastmod>
 </url>
 <url>
@@ -785,10 +801,6 @@
   <lastmod>2026-11-03</lastmod>
 </url>
 <url>
-  <loc>https://sysin.org/blog/adobe-premiere-elements/</loc>
-  <lastmod>2026-11-02</lastmod>
-</url>
-<url>
   <loc>https://sysin.org/blog/adobe-photoshop-elements/</loc>
   <lastmod>2026-11-02</lastmod>
 </url>
@@ -1139,10 +1151,6 @@
 <url>
   <loc>https://sysin.org/blog/windows-11-26h2/</loc>
   <lastmod>2026-09-18</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/affinity-3/</loc>
-  <lastmod>2026-09-16</lastmod>
 </url>
 <url>
   <loc>https://sysin.org/blog/cisco-fmc-7/</loc>
@@ -1951,10 +1959,6 @@
 <url>
   <loc>https://sysin.org/blog/f5-big-ip-21/</loc>
   <lastmod>2025-11-10</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/affinity-2/</loc>
-  <lastmod>2025-10-28</lastmod>
 </url>
 <url>
   <loc>https://sysin.org/blog/affinity-publisher/</loc>

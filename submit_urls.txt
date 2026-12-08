@@ -1,9 +1,13 @@
+https://sysin.org/blog/aid4mail/
+https://sysin.org/blog/affinity-3/
+https://sysin.org/blog/affinity-2/
+https://sysin.org/blog/adobe-premiere-elements/
+https://sysin.org/blog/metasploit-framework-6/
 https://sysin.org/blog/ej-technologies-install4j/
 https://sysin.org/blog/ej-technologies-jprofiler/
 https://sysin.org/blog/windows-server-2028/
 https://sysin.org/blog/elastic-9/
 https://sysin.org/blog/nexpose/
-https://sysin.org/blog/metasploit-framework-6/
 https://sysin.org/blog/metasploit-pro-5/
 https://sysin.org/blog/gitea-enterprise/
 https://sysin.org/blog/openshot/
@@ -14,7 +18,3 @@ https://sysin.org/blog/open-suite/
 https://sysin.org/blog/brute-ratel/
 https://sysin.org/blog/cobalt-strike/
 https://sysin.org/blog/passware-kit-mobile/
-https://sysin.org/blog/vmware-tools-13/
-https://sysin.org/blog/vmware-tools-12/
-https://sysin.org/blog/vmware-vsphere-express-9/
-https://sysin.org/blog/vmware-esxi-9/
