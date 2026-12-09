@@ -1,252 +1,252 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>sysin</title><icon>https://sysin.cn/img/favicon.png</icon><subtitle>软件技术 | SYStem INside</subtitle>
-  <link href="https://sysin.cn/atom.xml" rel="self"/>
-  <link href="https://sysin.cn/"/>
-  <updated>2026-12-09T02:41:44.837Z</updated>
-  <id>https://sysin.cn/</id>
+  <title>sysin</title><icon>https://sysin.org/img/favicon.png</icon><subtitle>SYStem INside | 软件技术</subtitle>
+  <link href="https://sysin.org/atom.xml" rel="self"/>
+  <link href="https://sysin.org/"/>
+  <updated>2026-12-09T07:37:14.023Z</updated>
+  <id>https://sysin.org/</id>
   <author>
     <name>sysin</name><email>e-mail_address</email>
   </author>
   <generator uri="https://sysin.org/">sysin</generator>
   <entry>
+    <title>Microsoft SQL Server 2025 RTM GDR &amp; CU11 (2026 年 12 月安全更新)</title>
+    <link href="https://sysin.org/blog/sql-server-2025/?utm_source=atom"/>
+    <id>https://sysin.org/blog/sql-server-2025/</id>
+    <published>2026-12-09T02:06:25.000Z</published>
+    <updated>2026-12-09T07:37:14.023Z</updated>
+    <summary type="html">SQL Server 2025 引入原生 AI 与向量搜索能力，增强智能查询、数据分析和 Azure 集成，为新一代 AI 驱动应用提供企业级数据平台。</summary>
+  </entry>
+  <entry>
+    <title>Microsoft SQL Server 2022 RTM GDR &amp; CU28 (2026 年 12 月安全更新)</title>
+    <link href="https://sysin.org/blog/sql-server-2022/?utm_source=atom"/>
+    <id>https://sysin.org/blog/sql-server-2022/</id>
+    <published>2026-12-09T02:06:22.000Z</published>
+    <updated>2026-12-09T07:37:09.791Z</updated>
+    <summary type="html">SQL Server 2022 强化 Azure 集成、智能性能优化和安全防护能力，提供面向混合云环境的新一代企业数据平台。</summary>
+  </entry>
+  <entry>
+    <title>Microsoft SQL Server 2019 RTM GDR &amp; CU32 (2026 年 12 月安全更新)</title>
+    <link href="https://sysin.org/blog/sql-server-2019/?utm_source=atom"/>
+    <id>https://sysin.org/blog/sql-server-2019/</id>
+    <published>2026-12-09T02:06:19.000Z</published>
+    <updated>2026-12-09T07:37:02.185Z</updated>
+    <summary type="html">SQL Server 2019 新增大数据群集、数据虚拟化和智能性能优化，提升数据分析、查询效率及跨平台数据整合能力。</summary>
+  </entry>
+  <entry>
+    <title>Microsoft SQL Server 2017 RTM GDR &amp; CU31 (2026 年 12 月安全更新)</title>
+    <link href="https://sysin.org/blog/sql-server-2017/?utm_source=atom"/>
+    <id>https://sysin.org/blog/sql-server-2017/</id>
+    <published>2026-12-09T02:06:17.000Z</published>
+    <updated>2026-12-09T07:38:21.770Z</updated>
+    <summary type="html">SQL Server 2017 首次支持 Windows、Linux 和 Docker 跨平台部署，并新增自适应查询处理、图形数据库及 Python 集成等功能。</summary>
+  </entry>
+  <entry>
     <title>DBeaver 26.3 Multilingual (macOS, Linux, Windows) - 通用数据库工具</title>
-    <link href="https://sysin.cn/blog/dbeaver/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/dbeaver/</id>
+    <link href="https://sysin.org/blog/dbeaver/?utm_source=atom"/>
+    <id>https://sysin.org/blog/dbeaver/</id>
     <published>2026-12-09T01:18:50.000Z</published>
     <updated>2026-12-09T02:41:44.837Z</updated>
     <summary type="html">DBeaver 26 是一款跨平台通用数据库管理工具，支持数百种 SQL、NoSQL 和云数据库，提供 SQL 编辑、数据浏览、数据库管理、数据迁移、分析和报表等功能，满足开发、管理与数据分析等专业需求。</summary>
   </entry>
   <entry>
     <title>WPS Office for Mac 2026 冬季更新 12.1.30313 - 写作、表格、PPT 和 PDF 编辑</title>
-    <link href="https://sysin.cn/blog/wps-for-mac/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/wps-for-mac/</id>
+    <link href="https://sysin.org/blog/wps-for-mac/?utm_source=atom"/>
+    <id>https://sysin.org/blog/wps-for-mac/</id>
     <published>2026-12-08T01:32:08.000Z</published>
     <updated>2026-12-08T02:14:39.783Z</updated>
     <summary type="html">WPS Office for Mac 是一款适用于 macOS 的免费办公软件，提供文字、表格、演示和 PDF 编辑功能，全面兼容 Microsoft Office 文件格式，支持云同步与跨平台办公。</summary>
   </entry>
   <entry>
     <title>Metasploit Framework 6.5.15 - 开源渗透测试框架</title>
-    <link href="https://sysin.cn/blog/metasploit-framework-6/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/metasploit-framework-6/</id>
+    <link href="https://sysin.org/blog/metasploit-framework-6/?utm_source=atom"/>
+    <id>https://sysin.org/blog/metasploit-framework-6/</id>
     <published>2026-12-08T01:21:00.000Z</published>
     <updated>2026-12-08T09:06:53.553Z</updated>
     <summary type="html">Metasploit 6.5 代表了该框架的一次重要演进，旨在提升现代安全测试中的易用性和真实性。从用户长期期待的 Malleable C2 Profiles 集成、全新的 MCP Server，到高级 NTLM Relay、增强版 Fetch Payload 工具，以及 MITRE ATT&amp;CK 标签引入，以支持越来越复杂和自动化的安全测试流程。</summary>
   </entry>
   <entry>
     <title>OpenShot 4.3 (Linux, macOS, Windows) - 免费开源视频编辑器</title>
-    <link href="https://sysin.cn/blog/openshot/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/openshot/</id>
+    <link href="https://sysin.org/blog/openshot/?utm_source=atom"/>
+    <id>https://sysin.org/blog/openshot/</id>
     <published>2026-12-08T01:18:35.000Z</published>
     <updated>2026-12-08T02:49:14.147Z</updated>
     <summary type="html">OpenShot 4 以前所未有的方式进行录制、编辑与调色。您可以直接在项目中录制屏幕、摄像头、麦克风和系统音频。可以使用色轮、曲线、LUT 以及专业视频示波器对素材进行校色和调色。还可以借助本地运行的 AI 模型分离主体，并创建从动态音频可视化效果到电影级影像风格等各种效果。</summary>
   </entry>
   <entry>
     <title>Open Suite 2026.12.08 - Web 应用安全测试和扫描</title>
-    <link href="https://sysin.cn/blog/open-suite/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/open-suite/</id>
+    <link href="https://sysin.org/blog/open-suite/?utm_source=atom"/>
+    <id>https://sysin.org/blog/open-suite/</id>
     <published>2026-12-08T01:17:12.000Z</published>
     <updated>2026-12-09T04:09:55.677Z</updated>
     <summary type="html">Open Suite 是 Burp Suite 的免费开源替代方案。捕获、检查、重放和篡改浏览器与 Web 应用程序之间的流量，然后通过爬取和审计发现真实的安全漏洞。</summary>
   </entry>
   <entry>
     <title>Metasploit Pro 5.1.1-2026120401 (Linux, Windows) - 专业渗透测试框架</title>
-    <link href="https://sysin.cn/blog/metasploit-pro-5/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/metasploit-pro-5/</id>
+    <link href="https://sysin.org/blog/metasploit-pro-5/?utm_source=atom"/>
+    <id>https://sysin.org/blog/metasploit-pro-5/</id>
     <published>2026-12-08T01:05:50.000Z</published>
     <updated>2026-12-08T02:49:46.727Z</updated>
     <summary type="html">Metasploit Pro 5.1 新增了适用于 HTTP Meterpreter Payload 的流量伪装（Evasion）能力、服务层级关系跟踪支持、更深入且交互性更强的网络拓扑视图，并持续推进现代化、一致性的用户界面体验。本次发布基于 Metasploit Framework 6.5。</summary>
   </entry>
   <entry>
     <title>Nexpose 8.71 for Linux &amp; Windows - 漏洞扫描</title>
-    <link href="https://sysin.cn/blog/nexpose/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/nexpose/</id>
+    <link href="https://sysin.org/blog/nexpose/?utm_source=atom"/>
+    <id>https://sysin.org/blog/nexpose/</id>
     <published>2026-12-08T01:01:05.000Z</published>
     <updated>2026-12-08T02:49:55.595Z</updated>
     <summary type="html">Rapid7 Nexpose 是一款专业的漏洞扫描与漏洞管理软件，支持自动化资产发现、漏洞检测、风险优先级分析、合规审计及详细报告生成，适用于企业安全运营和持续漏洞管理。</summary>
   </entry>
   <entry>
     <title>Passware Kit Mobile 2026 v1 - Android 和 iOS 移动设备取证工具</title>
-    <link href="https://sysin.cn/blog/passware-kit-mobile/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/passware-kit-mobile/</id>
+    <link href="https://sysin.org/blog/passware-kit-mobile/?utm_source=atom"/>
+    <id>https://sysin.org/blog/passware-kit-mobile/</id>
     <published>2026-12-06T01:26:01.000Z</published>
     <updated>2026-12-06T07:40:01.025Z</updated>
     <summary type="html">Passware Kit Mobile 是一款易于使用的 Android 和 iPhone 取证工具，可提取并解密数据，还支持从已停用的 iPhone 设备中恢复数据。</summary>
   </entry>
   <entry>
     <title>Brute Ratel v2.7 发布 - 红队演练和对手模拟 C2 框架</title>
-    <link href="https://sysin.cn/blog/brute-ratel/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/brute-ratel/</id>
+    <link href="https://sysin.org/blog/brute-ratel/?utm_source=atom"/>
+    <id>https://sysin.org/blog/brute-ratel/</id>
     <published>2026-12-06T01:02:07.000Z</published>
     <updated>2026-12-06T08:45:23.372Z</updated>
     <summary type="html">专为红队演练和对手模拟打造的定制化命令与控制中心（C2）。</summary>
   </entry>
   <entry>
     <title>Omnissa Horizon 8 2603.1 (8.18.1) ESB Release 新增功能和文件列表</title>
-    <link href="https://sysin.cn/blog/omnissa-horizon-8-2603/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/omnissa-horizon-8-2603/</id>
+    <link href="https://sysin.org/blog/omnissa-horizon-8-2603/?utm_source=atom"/>
+    <id>https://sysin.org/blog/omnissa-horizon-8-2603/</id>
     <published>2026-12-04T01:26:03.000Z</published>
     <updated>2026-12-04T06:43:51.517Z</updated>
     <summary type="html"><![CDATA[<p>请访问原文链接：<a href="/blog/omnissa-horizon-8/?utm_source=atom" title="Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件">Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件</a> 查看最新版。]]></summary>
   </entry>
   <entry>
     <title>Wireshark 5.0 for Linux, macOS, Windows - 开源网络协议分析器</title>
-    <link href="https://sysin.cn/blog/wireshark-5/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/wireshark-5/</id>
+    <link href="https://sysin.org/blog/wireshark-5/?utm_source=atom"/>
+    <id>https://sysin.org/blog/wireshark-5/</id>
     <published>2026-12-04T01:10:58.000Z</published>
     <updated>2026-12-04T06:55:45.403Z</updated>
     <summary type="html">Wireshark 是一款强大的开源网络协议分析工具，用户可以通过它捕获并交互式地浏览计算机网络中运行的流量，从而深入检查数百种协议。</summary>
   </entry>
   <entry>
     <title>FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件</title>
-    <link href="https://sysin.cn/blog/freecad/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/freecad/</id>
+    <link href="https://sysin.org/blog/freecad/?utm_source=atom"/>
+    <id>https://sysin.org/blog/freecad/</id>
     <published>2026-12-04T01:01:10.000Z</published>
     <updated>2026-12-04T03:34:53.990Z</updated>
     <summary type="html"><![CDATA[<p>请访问原文链接：<a href="/blog/freecad/?utm_source=atom" title="FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件">FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件</a> 查看最新版。]]></summary>
   </entry>
   <entry>
     <title>Veeam Data Platform 13.2 - 数据保护和管理解决方案</title>
-    <link href="https://sysin.cn/blog/veeam-data-platform/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/veeam-data-platform/</id>
+    <link href="https://sysin.org/blog/veeam-data-platform/?utm_source=atom"/>
+    <id>https://sysin.org/blog/veeam-data-platform/</id>
     <published>2026-12-03T01:20:07.000Z</published>
     <updated>2026-12-03T07:02:33.004Z</updated>
     <summary type="html">Veeam Data Platform 13 是企业级数据保护平台，集成备份恢复、监控分析与灾难恢复编排能力，支持 VMware、Hyper-V、物理服务器、云平台、NAS 及企业应用等工作负载，提供统一的数据保护、勒索软件防护、安全恢复及运维管理解决方案。</summary>
   </entry>
   <entry>
     <title>Veeam Recovery Orchestrator 13.2 (Windows) - 恢复编排与合规管理</title>
-    <link href="https://sysin.cn/blog/veeam-recovery-orchestrator-13/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/veeam-recovery-orchestrator-13/</id>
+    <link href="https://sysin.org/blog/veeam-recovery-orchestrator-13/?utm_source=atom"/>
+    <id>https://sysin.org/blog/veeam-recovery-orchestrator-13/</id>
     <published>2026-12-03T01:20:02.000Z</published>
     <updated>2026-12-03T07:03:38.678Z</updated>
     <summary type="html">Veeam Recovery Orchestrator 13 是一款企业级灾难恢复编排与自动化平台，支持 Veeam Backup &amp; Replication 副本、备份及 CDP 策略的统一编排与管理，提供自动化恢复计划、灾难恢复演练、恢复验证、依赖关系编排、文档生成及合规审计等功能。</summary>
   </entry>
   <entry>
     <title>Veeam ONE 13.2 (Windows) - 数据保护的可观测性和智能洞察</title>
-    <link href="https://sysin.cn/blog/veeam-one-13/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/veeam-one-13/</id>
+    <link href="https://sysin.org/blog/veeam-one-13/?utm_source=atom"/>
+    <id>https://sysin.org/blog/veeam-one-13/</id>
     <published>2026-12-03T01:20:01.000Z</published>
     <updated>2026-12-03T07:03:18.250Z</updated>
     <summary type="html">Veeam ONE 13 是企业级监控与分析平台，支持 Veeam Backup &amp; Replication、VMware vSphere、Microsoft Hyper-V 等环境的统一监控与管理，提供实时性能监控、智能告警、容量规划、报表分析及基础设施健康检查。</summary>
   </entry>
   <entry>
     <title>Veeam Backup &amp; Replication 13.2 (Windows | VMware | Hyper-V) - 备份与恢复</title>
-    <link href="https://sysin.cn/blog/veeam-backup-13/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/veeam-backup-13/</id>
+    <link href="https://sysin.org/blog/veeam-backup-13/?utm_source=atom"/>
+    <id>https://sysin.org/blog/veeam-backup-13/</id>
     <published>2026-12-03T01:20:00.000Z</published>
     <updated>2026-12-03T07:03:07.224Z</updated>
     <summary type="html">Veeam Backup &amp; Replication 13 是企业级数据备份与灾难恢复平台，支持 VMware、Hyper-V、物理服务器、云平台及企业应用的统一备份与恢复，提供镜像级备份、CDP、复制、不可变备份、快速恢复及勒索软件防护等功能。</summary>
   </entry>
   <entry>
     <title>Azure DevOps Server 25H2 Patch 10 - 企业级本地 DevOps 协作与持续交付平台</title>
-    <link href="https://sysin.cn/blog/azure-devops-server/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/azure-devops-server/</id>
+    <link href="https://sysin.org/blog/azure-devops-server/?utm_source=atom"/>
+    <id>https://sysin.org/blog/azure-devops-server/</id>
     <published>2026-12-03T01:16:26.000Z</published>
     <updated>2026-12-09T02:25:40.506Z</updated>
     <summary type="html">Azure DevOps Server是一组在本地托管，且面向整个团队的协作软件开发工具。Azure DevOps Server 与现有 IDE 或编辑器集成，可帮助跨职能团队有效处理各种规模的项目。</summary>
   </entry>
   <entry>
     <title>Gitea Enterprise 28.4 (Linux, FreeBSD, macOS, Windows) - 本地部署的企业级 Git 服务</title>
-    <link href="https://sysin.cn/blog/gitea-enterprise/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/gitea-enterprise/</id>
+    <link href="https://sysin.org/blog/gitea-enterprise/?utm_source=atom"/>
+    <id>https://sysin.org/blog/gitea-enterprise/</id>
     <published>2026-12-03T01:15:55.000Z</published>
     <updated>2026-12-08T02:49:27.174Z</updated>
     <summary type="html">Gitea Enterprise 是基于开源 Gitea 项目开发的增强版，主要增强了企业级的高可用架构、精细化的企业安全审计（如审计日志、高级权限控制）以及官方提供的商业技术支持。</summary>
   </entry>
   <entry>
     <title>AppSpider 7.5.031 for Windows - Web 应用程序安全测试</title>
-    <link href="https://sysin.cn/blog/appspider/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/appspider/</id>
+    <link href="https://sysin.org/blog/appspider/?utm_source=atom"/>
+    <id>https://sysin.org/blog/appspider/</id>
     <published>2026-12-03T01:15:09.000Z</published>
     <updated>2026-12-08T02:11:05.587Z</updated>
     <summary type="html">AppSpider 是 Rapid7 推出的动态应用安全测试（DAST）平台，支持 Web 应用和 API 自动化漏洞扫描，可检测 SQL 注入、跨站脚本（XSS）等安全问题，并生成详细修复建议，帮助企业持续提升应用安全防护能力。</summary>
   </entry>
   <entry>
     <title>Proxmox Datacenter Manager 1.2 - 集中管理 Proxmox 虚拟化环境</title>
-    <link href="https://sysin.cn/blog/proxmox-datacenter-manager/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/proxmox-datacenter-manager/</id>
+    <link href="https://sysin.org/blog/proxmox-datacenter-manager/?utm_source=atom"/>
+    <id>https://sysin.org/blog/proxmox-datacenter-manager/</id>
     <published>2026-12-03T01:11:01.000Z</published>
     <updated>2026-12-03T01:30:22.727Z</updated>
     <summary type="html"><![CDATA[<p>请访问原文链接：<a href="/blog/proxmox-datacenter-manager/?utm_source=atom" title="Proxmox Datacenter Manager 1.2 - 集中管理 Proxmox 虚拟化环境">Proxmox Datacenter Manager 1.2 - 集中管理 Proxmox 虚拟化环境</a> 查看最新版。]]></summary>
   </entry>
   <entry>
     <title>Cisco IOS XRd vRouter 26.2.2 - 容器化的 IOS XR 操作系统</title>
-    <link href="https://sysin.cn/blog/cisco-ios-xrd/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/cisco-ios-xrd/</id>
+    <link href="https://sysin.org/blog/cisco-ios-xrd/?utm_source=atom"/>
+    <id>https://sysin.org/blog/cisco-ios-xrd/</id>
     <published>2026-12-02T01:26:22.000Z</published>
     <updated>2026-12-02T01:26:22.000Z</updated>
     <summary type="html">XRd 是一种容器化的 XR 操作系统，可以部署在任何类型的本地基础设施或公有云基础设施上。XRd 将业界领先的路由协议栈带入云环境，提供一致的 XR 使用体验。</summary>
   </entry>
   <entry>
     <title>SonicWall NSv SonicOSX 8.2.3 - 面向虚拟化和云环境的下一代防火墙</title>
-    <link href="https://sysin.cn/blog/sonicwall-nsv/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/sonicwall-nsv/</id>
+    <link href="https://sysin.org/blog/sonicwall-nsv/?utm_source=atom"/>
+    <id>https://sysin.org/blog/sonicwall-nsv/</id>
     <published>2026-12-02T01:15:00.000Z</published>
     <updated>2026-12-02T01:15:00.000Z</updated>
     <summary type="html">SonicWall NSv 是一款基于软件的下一代防火墙（NGFW），以虚拟机（VM）或云实例的形式交付。所有型号均支持 VMware ESXi、Microsoft Hyper-V、KVM、AWS 和 Azure；Gen 8 新增了对 Proxmox 的支持。</summary>
   </entry>
   <entry>
     <title>NAKIVO Backup &amp; Replication 11.3 - 备份、勒索软件防护与灾难恢复</title>
-    <link href="https://sysin.cn/blog/nakivo-backup-11/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/nakivo-backup-11/</id>
+    <link href="https://sysin.org/blog/nakivo-backup-11/?utm_source=atom"/>
+    <id>https://sysin.org/blog/nakivo-backup-11/</id>
     <published>2026-12-01T01:11:11.000Z</published>
     <updated>2026-12-01T01:11:11.000Z</updated>
     <summary type="html">NAKIVO Backup &amp; Replication 11.3 发布，VMware 到 Proxmox VE 的迁移、勒索软件检测、Proxmox 灾难恢复功能扩展，以及更广泛的平台支持。</summary>
   </entry>
   <entry>
     <title>Linux 产品链接汇总</title>
-    <link href="https://sysin.cn/blog/linux/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/linux/</id>
+    <link href="https://sysin.org/blog/linux/?utm_source=atom"/>
+    <id>https://sysin.org/blog/linux/</id>
     <published>2026-12-01T01:06:00.000Z</published>
     <updated>2026-12-01T01:06:00.000Z</updated>
     <summary type="html">Linux 是构建现代计算世界的开放操作系统内核。源于开放，生于协作，共同塑造更加开放、自由而美好的计算世界。</summary>
   </entry>
   <entry>
     <title>VMware 产品下载汇总</title>
-    <link href="https://sysin.cn/blog/vmware/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/vmware/</id>
+    <link href="https://sysin.org/blog/vmware/?utm_source=atom"/>
+    <id>https://sysin.org/blog/vmware/</id>
     <published>2026-12-01T01:02:00.000Z</published>
     <updated>2026-12-03T07:04:57.430Z</updated>
     <summary type="html">VMware 面向现代数据中心构建虚拟化与软件定义基础设施，以软件的方式统一计算、网络与存储。</summary>
   </entry>
   <entry>
     <title>macOS 下载汇总 (系统、应用和教程)</title>
-    <link href="https://sysin.cn/blog/macos/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/macos/</id>
+    <link href="https://sysin.org/blog/macos/?utm_source=atom"/>
+    <id>https://sysin.org/blog/macos/</id>
     <published>2026-12-01T01:01:00.000Z</published>
     <updated>2026-12-01T01:01:00.000Z</updated>
     <summary type="html">精心优化，体验感愉悦升华。了解 macOS，探索 Apple 为 Mac 打造的桌面操作系统，及其强大的功能、性能和安全性。</summary>
-  </entry>
-  <entry>
-    <title>NetApp ONTAP Select 9.19.1 - 软件定义的存储</title>
-    <link href="https://sysin.cn/blog/netapp-ontap-select-9/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/netapp-ontap-select-9/</id>
-    <published>2026-11-30T01:28:12.000Z</published>
-    <updated>2026-11-30T01:28:12.000Z</updated>
-    <summary type="html">NetApp ONTAP Select 软件定义的存储虚拟设备将云的敏捷性和精细容量扩展优势与内部部署存储的灵活性、故障恢复能力和数据定位融为一体。</summary>
-  </entry>
-  <entry>
-    <title>Omnissa Horizon 8 2503.3 (8.15.3) ESB Release - 虚拟桌面基础架构 (VDI) 和应用软件</title>
-    <link href="https://sysin.cn/blog/omnissa-horizon-8-2503/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/omnissa-horizon-8-2503/</id>
-    <published>2026-11-28T01:25:03.000Z</published>
-    <updated>2026-12-04T06:43:48.056Z</updated>
-    <summary type="html"><![CDATA[<p>请访问原文链接：<a href="/blog/omnissa-horizon-8/?utm_source=atom" title="Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件">Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件</a> 查看最新版。]]></summary>
-  </entry>
-  <entry>
-    <title>Omnissa Horizon 8 2609.1 (8.20.1) 新增功能和文件列表</title>
-    <link href="https://sysin.cn/blog/omnissa-horizon-8-2609/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/omnissa-horizon-8-2609/</id>
-    <published>2026-11-27T01:26:09.000Z</published>
-    <updated>2026-12-04T06:43:55.253Z</updated>
-    <summary type="html"><![CDATA[<p>请访问原文链接：<a href="/blog/omnissa-horizon-8/?utm_source=atom" title="Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件">Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件</a> 查看最新版。]]></summary>
-  </entry>
-  <entry>
-    <title>Omnissa Horizon 8 2606.1 (8.19.1) 新增功能和文件列表</title>
-    <link href="https://sysin.cn/blog/omnissa-horizon-8-2606/?utm_source=atom"/>
-    <id>https://sysin.cn/blog/omnissa-horizon-8-2606/</id>
-    <published>2026-11-27T01:26:06.000Z</published>
-    <updated>2026-12-04T06:43:53.387Z</updated>
-    <summary type="html"><![CDATA[<p>请访问原文链接：<a href="/blog/omnissa-horizon-8/?utm_source=atom" title="Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件">Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件</a> 查看最新版。]]></summary>
   </entry>
 </feed>
