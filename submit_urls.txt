@@ -1,3 +1,4 @@
+https://sysin.org/blog/exchange-server-se/
 https://sysin.org/blog/sql-server-2017/
 https://sysin.org/blog/vmware-esxi-8-u3-oem/
 https://sysin.org/blog/vmware-esxi-9-oem/
@@ -17,4 +18,3 @@ https://sysin.org/blog/adobe-premiere-elements/
 https://sysin.org/blog/metasploit-framework-6/
 https://sysin.org/blog/ej-technologies-install4j/
 https://sysin.org/blog/ej-technologies-jprofiler/
-https://sysin.org/blog/windows-server-2028/
