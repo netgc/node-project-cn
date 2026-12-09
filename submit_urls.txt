@@ -1,3 +1,7 @@
+https://sysin.org/blog/vmware-esxi-9-sysin/
+https://sysin.org/blog/vmware-esxi-9-oem/
+https://sysin.org/blog/vmware-esxi-9/
+https://sysin.org/blog/vmware-esxi-8-u3-oem/
 https://sysin.org/blog/dbeaver/
 https://sysin.org/blog/azure-devops-server/
 https://sysin.org/blog/vmware-cloud-foundation-9/
@@ -14,7 +18,3 @@ https://sysin.org/blog/nexpose/
 https://sysin.org/blog/metasploit-pro-5/
 https://sysin.org/blog/gitea-enterprise/
 https://sysin.org/blog/openshot/
-https://sysin.org/blog/wps-for-mac/
-https://sysin.org/blog/appspider/
-https://sysin.org/blog/ida-pro/
-https://sysin.org/blog/open-suite/
