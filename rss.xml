@@ -4,223 +4,223 @@
   xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>sysin</title>
-    <link>https://sysin.org/</link>
+    <link>https://sysin.cn/</link>
     <image>
-      <url>https://sysin.org/img/favicon.png</url>
+      <url>https://sysin.cn/img/favicon.png</url>
       <title>sysin</title>
-      <link>https://sysin.org/</link>
+      <link>https://sysin.cn/</link>
     </image>
-    <atom:link href="https://sysin.org/rss.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://sysin.cn/rss.xml" rel="self" type="application/rss+xml"/>
     <description>专注于操作系统级和 IT 专业类软件产品分享和技术研究</description>
     <pubDate>Wed, 09 Dec 2026 07:48:23 GMT</pubDate>
     <generator>sysin.org</generator>
     <item>
       <title>Microsoft Exchange Server SE RTM (Dec 2026 SU13) - 本地部署的企业级电子邮件解决方案</title>
-      <link>https://sysin.org/blog/exchange-server-se/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/exchange-server-se/</guid>
+      <link>https://sysin.cn/blog/exchange-server-se/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/exchange-server-se/</guid>
       <pubDate>Wed, 09 Dec 2026 03:01:10 GMT</pubDate>
       <description>Exchange Server SE 是 Microsoft 面向订阅模式推出的新一代 Exchange Server，提供本地部署的企业邮件、日历、联系人及协作服务，并采用持续更新的产品生命周期模式。</description>
     </item>
     <item>
       <title>Microsoft SQL Server 2025 RTM GDR &amp; CU11 (2026 年 12 月安全更新)</title>
-      <link>https://sysin.org/blog/sql-server-2025/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/sql-server-2025/</guid>
+      <link>https://sysin.cn/blog/sql-server-2025/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/sql-server-2025/</guid>
       <pubDate>Wed, 09 Dec 2026 02:06:25 GMT</pubDate>
       <description>SQL Server 2025 引入原生 AI 与向量搜索能力，增强智能查询、数据分析和 Azure 集成，为新一代 AI 驱动应用提供企业级数据平台。</description>
     </item>
     <item>
       <title>Microsoft SQL Server 2022 RTM GDR &amp; CU28 (2026 年 12 月安全更新)</title>
-      <link>https://sysin.org/blog/sql-server-2022/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/sql-server-2022/</guid>
+      <link>https://sysin.cn/blog/sql-server-2022/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/sql-server-2022/</guid>
       <pubDate>Wed, 09 Dec 2026 02:06:22 GMT</pubDate>
       <description>SQL Server 2022 强化 Azure 集成、智能性能优化和安全防护能力，提供面向混合云环境的新一代企业数据平台。</description>
     </item>
     <item>
       <title>Microsoft SQL Server 2019 RTM GDR &amp; CU32 (2026 年 12 月安全更新)</title>
-      <link>https://sysin.org/blog/sql-server-2019/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/sql-server-2019/</guid>
+      <link>https://sysin.cn/blog/sql-server-2019/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/sql-server-2019/</guid>
       <pubDate>Wed, 09 Dec 2026 02:06:19 GMT</pubDate>
       <description>SQL Server 2019 新增大数据群集、数据虚拟化和智能性能优化，提升数据分析、查询效率及跨平台数据整合能力。</description>
     </item>
     <item>
       <title>Microsoft SQL Server 2017 RTM GDR &amp; CU31 (2026 年 12 月安全更新)</title>
-      <link>https://sysin.org/blog/sql-server-2017/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/sql-server-2017/</guid>
+      <link>https://sysin.cn/blog/sql-server-2017/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/sql-server-2017/</guid>
       <pubDate>Wed, 09 Dec 2026 02:06:17 GMT</pubDate>
       <description>SQL Server 2017 首次支持 Windows、Linux 和 Docker 跨平台部署，并新增自适应查询处理、图形数据库及 Python 集成等功能。</description>
     </item>
     <item>
       <title>DBeaver 26.3 Multilingual (macOS, Linux, Windows) - 通用数据库工具</title>
-      <link>https://sysin.org/blog/dbeaver/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/dbeaver/</guid>
+      <link>https://sysin.cn/blog/dbeaver/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/dbeaver/</guid>
       <pubDate>Wed, 09 Dec 2026 01:18:50 GMT</pubDate>
       <description>DBeaver 26 是一款跨平台通用数据库管理工具，支持数百种 SQL、NoSQL 和云数据库，提供 SQL 编辑、数据浏览、数据库管理、数据迁移、分析和报表等功能，满足开发、管理与数据分析等专业需求。</description>
     </item>
     <item>
       <title>WPS Office for Mac 2026 冬季更新 12.1.30313 - 写作、表格、PPT 和 PDF 编辑</title>
-      <link>https://sysin.org/blog/wps-for-mac/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/wps-for-mac/</guid>
+      <link>https://sysin.cn/blog/wps-for-mac/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/wps-for-mac/</guid>
       <pubDate>Tue, 08 Dec 2026 01:32:08 GMT</pubDate>
       <description>WPS Office for Mac 是一款适用于 macOS 的免费办公软件，提供文字、表格、演示和 PDF 编辑功能，全面兼容 Microsoft Office 文件格式，支持云同步与跨平台办公。</description>
     </item>
     <item>
       <title>Metasploit Framework 6.5.15 - 开源渗透测试框架</title>
-      <link>https://sysin.org/blog/metasploit-framework-6/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/metasploit-framework-6/</guid>
+      <link>https://sysin.cn/blog/metasploit-framework-6/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/metasploit-framework-6/</guid>
       <pubDate>Tue, 08 Dec 2026 01:21:00 GMT</pubDate>
       <description>Metasploit 6.5 代表了该框架的一次重要演进，旨在提升现代安全测试中的易用性和真实性。从用户长期期待的 Malleable C2 Profiles 集成、全新的 MCP Server，到高级 NTLM Relay、增强版 Fetch Payload 工具，以及 MITRE ATT&amp;CK 标签引入，以支持越来越复杂和自动化的安全测试流程。</description>
     </item>
     <item>
       <title>OpenShot 4.3 (Linux, macOS, Windows) - 免费开源视频编辑器</title>
-      <link>https://sysin.org/blog/openshot/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/openshot/</guid>
+      <link>https://sysin.cn/blog/openshot/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/openshot/</guid>
       <pubDate>Tue, 08 Dec 2026 01:18:35 GMT</pubDate>
       <description>OpenShot 4 以前所未有的方式进行录制、编辑与调色。您可以直接在项目中录制屏幕、摄像头、麦克风和系统音频。可以使用色轮、曲线、LUT 以及专业视频示波器对素材进行校色和调色。还可以借助本地运行的 AI 模型分离主体，并创建从动态音频可视化效果到电影级影像风格等各种效果。</description>
     </item>
     <item>
       <title>Open Suite 2026.12.08 - Web 应用安全测试和扫描</title>
-      <link>https://sysin.org/blog/open-suite/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/open-suite/</guid>
+      <link>https://sysin.cn/blog/open-suite/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/open-suite/</guid>
       <pubDate>Tue, 08 Dec 2026 01:17:12 GMT</pubDate>
       <description>Open Suite 是 Burp Suite 的免费开源替代方案。捕获、检查、重放和篡改浏览器与 Web 应用程序之间的流量，然后通过爬取和审计发现真实的安全漏洞。</description>
     </item>
     <item>
       <title>Microsoft SQL Server 下载汇总 (2026 年 12 月安全更新)</title>
-      <link>https://sysin.org/blog/sql-server/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/sql-server/</guid>
+      <link>https://sysin.cn/blog/sql-server/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/sql-server/</guid>
       <pubDate>Tue, 08 Dec 2026 01:08:01 GMT</pubDate>
       <description>SQL Server 2025，SQL Server 2022，SQL Server 2019，SQL Server 2017，SQL Server 2016，SQL Server 2014，SQL Server 2012，SQL Server 2008 R2</description>
     </item>
     <item>
       <title>Metasploit Pro 5.1.1-2026120401 (Linux, Windows) - 专业渗透测试框架</title>
-      <link>https://sysin.org/blog/metasploit-pro-5/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/metasploit-pro-5/</guid>
+      <link>https://sysin.cn/blog/metasploit-pro-5/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/metasploit-pro-5/</guid>
       <pubDate>Tue, 08 Dec 2026 01:05:50 GMT</pubDate>
       <description>Metasploit Pro 5.1 新增了适用于 HTTP Meterpreter Payload 的流量伪装（Evasion）能力、服务层级关系跟踪支持、更深入且交互性更强的网络拓扑视图，并持续推进现代化、一致性的用户界面体验。本次发布基于 Metasploit Framework 6.5。</description>
     </item>
     <item>
       <title>SQL Server Management Studio (SSMS) 22.13 - 微软数据库管理工具</title>
-      <link>https://sysin.org/blog/ssms/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/ssms/</guid>
+      <link>https://sysin.cn/blog/ssms/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/ssms/</guid>
       <pubDate>Tue, 08 Dec 2026 01:01:11 GMT</pubDate>
       <description>SQL Server Management Studio (SSMS) 是一种集成环境，用于管理从 SQL Server 到 Azure SQL 数据库的任何 SQL 基础结构。SSMS 提供用于配置、监视和管理 SQL Server 和数据库实例的工具。</description>
     </item>
     <item>
       <title>Nexpose 8.71 for Linux &amp; Windows - 漏洞扫描</title>
-      <link>https://sysin.org/blog/nexpose/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/nexpose/</guid>
+      <link>https://sysin.cn/blog/nexpose/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/nexpose/</guid>
       <pubDate>Tue, 08 Dec 2026 01:01:05 GMT</pubDate>
       <description>Rapid7 Nexpose 是一款专业的漏洞扫描与漏洞管理软件，支持自动化资产发现、漏洞检测、风险优先级分析、合规审计及详细报告生成，适用于企业安全运营和持续漏洞管理。</description>
     </item>
     <item>
       <title>Passware Kit Mobile 2026 v1 - Android 和 iOS 移动设备取证工具</title>
-      <link>https://sysin.org/blog/passware-kit-mobile/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/passware-kit-mobile/</guid>
+      <link>https://sysin.cn/blog/passware-kit-mobile/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/passware-kit-mobile/</guid>
       <pubDate>Sun, 06 Dec 2026 01:26:01 GMT</pubDate>
       <description>Passware Kit Mobile 是一款易于使用的 Android 和 iPhone 取证工具，可提取并解密数据，还支持从已停用的 iPhone 设备中恢复数据。</description>
     </item>
     <item>
       <title>Brute Ratel v2.7 发布 - 红队演练和对手模拟 C2 框架</title>
-      <link>https://sysin.org/blog/brute-ratel/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/brute-ratel/</guid>
+      <link>https://sysin.cn/blog/brute-ratel/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/brute-ratel/</guid>
       <pubDate>Sun, 06 Dec 2026 01:02:07 GMT</pubDate>
       <description>专为红队演练和对手模拟打造的定制化命令与控制中心（C2）。</description>
     </item>
     <item>
       <title>Omnissa Horizon 8 2603.1 (8.18.1) ESB Release 新增功能和文件列表</title>
-      <link>https://sysin.org/blog/omnissa-horizon-8-2603/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/omnissa-horizon-8-2603/</guid>
+      <link>https://sysin.cn/blog/omnissa-horizon-8-2603/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/omnissa-horizon-8-2603/</guid>
       <pubDate>Fri, 04 Dec 2026 01:26:03 GMT</pubDate>
       <description><![CDATA[<p>请访问原文链接：<a href="/blog/omnissa-horizon-8/?utm_source=rss" title="Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件">Omnissa Horizon 8 2609.1 发布 - 虚拟桌面基础架构 (VDI) 和应用软件</a> 查看最新版。]]></description>
     </item>
     <item>
       <title>Wireshark 5.0 for Linux, macOS, Windows - 开源网络协议分析器</title>
-      <link>https://sysin.org/blog/wireshark-5/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/wireshark-5/</guid>
+      <link>https://sysin.cn/blog/wireshark-5/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/wireshark-5/</guid>
       <pubDate>Fri, 04 Dec 2026 01:10:58 GMT</pubDate>
       <description>Wireshark 是一款强大的开源网络协议分析工具，用户可以通过它捕获并交互式地浏览计算机网络中运行的流量，从而深入检查数百种协议。</description>
     </item>
     <item>
       <title>FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件</title>
-      <link>https://sysin.org/blog/freecad/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/freecad/</guid>
+      <link>https://sysin.cn/blog/freecad/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/freecad/</guid>
       <pubDate>Fri, 04 Dec 2026 01:01:10 GMT</pubDate>
       <description><![CDATA[<p>请访问原文链接：<a href="/blog/freecad/?utm_source=rss" title="FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件">FreeCAD 26.3 (Linux, macOS, Windows) - 开源的参数化 3D 建模软件</a> 查看最新版。]]></description>
     </item>
     <item>
       <title>Veeam Data Platform 13.2 - 数据保护和管理解决方案</title>
-      <link>https://sysin.org/blog/veeam-data-platform/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/veeam-data-platform/</guid>
+      <link>https://sysin.cn/blog/veeam-data-platform/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/veeam-data-platform/</guid>
       <pubDate>Thu, 03 Dec 2026 01:20:07 GMT</pubDate>
       <description>Veeam Data Platform 13 是企业级数据保护平台，集成备份恢复、监控分析与灾难恢复编排能力，支持 VMware、Hyper-V、物理服务器、云平台、NAS 及企业应用等工作负载，提供统一的数据保护、勒索软件防护、安全恢复及运维管理解决方案。</description>
     </item>
     <item>
       <title>Veeam Recovery Orchestrator 13.2 (Windows) - 恢复编排与合规管理</title>
-      <link>https://sysin.org/blog/veeam-recovery-orchestrator-13/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/veeam-recovery-orchestrator-13/</guid>
+      <link>https://sysin.cn/blog/veeam-recovery-orchestrator-13/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/veeam-recovery-orchestrator-13/</guid>
       <pubDate>Thu, 03 Dec 2026 01:20:02 GMT</pubDate>
       <description>Veeam Recovery Orchestrator 13 是一款企业级灾难恢复编排与自动化平台，支持 Veeam Backup &amp; Replication 副本、备份及 CDP 策略的统一编排与管理，提供自动化恢复计划、灾难恢复演练、恢复验证、依赖关系编排、文档生成及合规审计等功能。</description>
     </item>
     <item>
       <title>Veeam ONE 13.2 (Windows) - 数据保护的可观测性和智能洞察</title>
-      <link>https://sysin.org/blog/veeam-one-13/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/veeam-one-13/</guid>
+      <link>https://sysin.cn/blog/veeam-one-13/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/veeam-one-13/</guid>
       <pubDate>Thu, 03 Dec 2026 01:20:01 GMT</pubDate>
       <description>Veeam ONE 13 是企业级监控与分析平台，支持 Veeam Backup &amp; Replication、VMware vSphere、Microsoft Hyper-V 等环境的统一监控与管理，提供实时性能监控、智能告警、容量规划、报表分析及基础设施健康检查。</description>
     </item>
     <item>
       <title>Veeam Backup &amp; Replication 13.2 (Windows | VMware | Hyper-V) - 备份与恢复</title>
-      <link>https://sysin.org/blog/veeam-backup-13/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/veeam-backup-13/</guid>
+      <link>https://sysin.cn/blog/veeam-backup-13/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/veeam-backup-13/</guid>
       <pubDate>Thu, 03 Dec 2026 01:20:00 GMT</pubDate>
       <description>Veeam Backup &amp; Replication 13 是企业级数据备份与灾难恢复平台，支持 VMware、Hyper-V、物理服务器、云平台及企业应用的统一备份与恢复，提供镜像级备份、CDP、复制、不可变备份、快速恢复及勒索软件防护等功能。</description>
     </item>
     <item>
       <title>Azure DevOps Server 25H2 Patch 10 - 企业级本地 DevOps 协作与持续交付平台</title>
-      <link>https://sysin.org/blog/azure-devops-server/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/azure-devops-server/</guid>
+      <link>https://sysin.cn/blog/azure-devops-server/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/azure-devops-server/</guid>
       <pubDate>Thu, 03 Dec 2026 01:16:26 GMT</pubDate>
       <description>Azure DevOps Server是一组在本地托管，且面向整个团队的协作软件开发工具。Azure DevOps Server 与现有 IDE 或编辑器集成，可帮助跨职能团队有效处理各种规模的项目。</description>
     </item>
     <item>
       <title>Gitea Enterprise 28.4 (Linux, FreeBSD, macOS, Windows) - 本地部署的企业级 Git 服务</title>
-      <link>https://sysin.org/blog/gitea-enterprise/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/gitea-enterprise/</guid>
+      <link>https://sysin.cn/blog/gitea-enterprise/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/gitea-enterprise/</guid>
       <pubDate>Thu, 03 Dec 2026 01:15:55 GMT</pubDate>
       <description>Gitea Enterprise 是基于开源 Gitea 项目开发的增强版，主要增强了企业级的高可用架构、精细化的企业安全审计（如审计日志、高级权限控制）以及官方提供的商业技术支持。</description>
     </item>
     <item>
       <title>AppSpider 7.5.031 for Windows - Web 应用程序安全测试</title>
-      <link>https://sysin.org/blog/appspider/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/appspider/</guid>
+      <link>https://sysin.cn/blog/appspider/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/appspider/</guid>
       <pubDate>Thu, 03 Dec 2026 01:15:09 GMT</pubDate>
       <description>AppSpider 是 Rapid7 推出的动态应用安全测试（DAST）平台，支持 Web 应用和 API 自动化漏洞扫描，可检测 SQL 注入、跨站脚本（XSS）等安全问题，并生成详细修复建议，帮助企业持续提升应用安全防护能力。</description>
     </item>
     <item>
       <title>Proxmox Datacenter Manager 1.2 - 集中管理 Proxmox 虚拟化环境</title>
-      <link>https://sysin.org/blog/proxmox-datacenter-manager/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/proxmox-datacenter-manager/</guid>
+      <link>https://sysin.cn/blog/proxmox-datacenter-manager/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/proxmox-datacenter-manager/</guid>
       <pubDate>Thu, 03 Dec 2026 01:11:01 GMT</pubDate>
       <description><![CDATA[<p>请访问原文链接：<a href="/blog/proxmox-datacenter-manager/?utm_source=rss" title="Proxmox Datacenter Manager 1.2 - 集中管理 Proxmox 虚拟化环境">Proxmox Datacenter Manager 1.2 - 集中管理 Proxmox 虚拟化环境</a> 查看最新版。]]></description>
     </item>
     <item>
       <title>Cisco IOS XRd vRouter 26.2.2 - 容器化的 IOS XR 操作系统</title>
-      <link>https://sysin.org/blog/cisco-ios-xrd/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/cisco-ios-xrd/</guid>
+      <link>https://sysin.cn/blog/cisco-ios-xrd/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/cisco-ios-xrd/</guid>
       <pubDate>Wed, 02 Dec 2026 01:26:22 GMT</pubDate>
       <description>XRd 是一种容器化的 XR 操作系统，可以部署在任何类型的本地基础设施或公有云基础设施上。XRd 将业界领先的路由协议栈带入云环境，提供一致的 XR 使用体验。</description>
     </item>
     <item>
       <title>SonicWall NSv SonicOSX 8.2.3 - 面向虚拟化和云环境的下一代防火墙</title>
-      <link>https://sysin.org/blog/sonicwall-nsv/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/sonicwall-nsv/</guid>
+      <link>https://sysin.cn/blog/sonicwall-nsv/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/sonicwall-nsv/</guid>
       <pubDate>Wed, 02 Dec 2026 01:15:00 GMT</pubDate>
       <description>SonicWall NSv 是一款基于软件的下一代防火墙（NGFW），以虚拟机（VM）或云实例的形式交付。所有型号均支持 VMware ESXi、Microsoft Hyper-V、KVM、AWS 和 Azure；Gen 8 新增了对 Proxmox 的支持。</description>
     </item>
     <item>
       <title>NAKIVO Backup &amp; Replication 11.3 - 备份、勒索软件防护与灾难恢复</title>
-      <link>https://sysin.org/blog/nakivo-backup-11/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/nakivo-backup-11/</guid>
+      <link>https://sysin.cn/blog/nakivo-backup-11/?utm_source=rss</link>
+      <guid>https://sysin.cn/blog/nakivo-backup-11/</guid>
       <pubDate>Tue, 01 Dec 2026 01:11:11 GMT</pubDate>
       <description>NAKIVO Backup &amp; Replication 11.3 发布，VMware 到 Proxmox VE 的迁移、勒索软件检测、Proxmox 灾难恢复功能扩展，以及更广泛的平台支持。</description>
     </item>
