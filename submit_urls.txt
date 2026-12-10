@@ -1,9 +1,9 @@
+https://sysin.org/blog/burp-suite/
 https://sysin.org/blog/burp-suite-pro-mac/
 https://sysin.org/blog/burp-suite-pro-win/
 https://sysin.org/blog/sql-server/
 https://sysin.org/blog/ssms/
 https://sysin.org/blog/burp-suite-pro/
-https://sysin.org/blog/burp-suite/
 https://sysin.org/blog/evilginx/
 https://sysin.org/blog/brute-ratel/
 https://sysin.org/blog/sql-server-2017/
