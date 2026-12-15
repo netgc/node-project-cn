@@ -1,27 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://sysin.org/blog/apple-safari-27/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/omnissa-access/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/macos-sequoia-boot-iso/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/macos-sequoia/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/apple-xcode-27/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/macos-tahoe/</loc>
+    <loc>https://sysin.org/blog/macos-golden-gate-boot-iso/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
@@ -33,7 +13,27 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://sysin.org/blog/macos-golden-gate-boot-iso/</loc>
+    <loc>https://sysin.org/blog/macos-tahoe/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/macos-sequoia-boot-iso/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/macos-sequoia/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/apple-safari-27/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/omnissa-access/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/apple-xcode-27/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
