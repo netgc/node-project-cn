@@ -3,12 +3,20 @@
   <title>sysin</title><icon>https://sysin.org/img/favicon.png</icon><subtitle>SYStem INside | 软件技术</subtitle>
   <link href="https://sysin.org/atom.xml" rel="self"/>
   <link href="https://sysin.org/"/>
-  <updated>2026-12-18T01:16:10.000Z</updated>
+  <updated>2026-12-18T08:48:21.765Z</updated>
   <id>https://sysin.org/</id>
   <author>
     <name>sysin</name><email>e-mail_address</email>
   </author>
   <generator uri="https://sysin.org/">sysin</generator>
+  <entry>
+    <title>VMware vCenter Server 8.0U3n 发布 - 集中管理 vSphere 环境</title>
+    <link href="https://sysin.org/blog/vmware-vcenter-8-u3/?utm_source=atom"/>
+    <id>https://sysin.org/blog/vmware-vcenter-8-u3/</id>
+    <published>2026-12-18T01:18:08.000Z</published>
+    <updated>2026-12-18T08:48:21.765Z</updated>
+    <summary type="html">VMware vCenter Server 8.0U3 提供强大的数据中心集中管理能力。支持近乎零停机的版本更新、增强型 vLCM 镜像定制与 AI/GPU 算力集群监控，全面提升企业虚拟化基础设施的运维效率与可靠性。</summary>
+  </entry>
   <entry>
     <title>VMware Workstation Pro 26H2 macOS Unlocker &amp; OEM BIOS 2.7 for Linux 定制版</title>
     <link href="https://sysin.org/blog/vmware-workstation-unlocker-linux/?utm_source=atom"/>
@@ -240,13 +248,5 @@
     <published>2026-12-10T01:18:02.000Z</published>
     <updated>2026-12-10T01:18:02.000Z</updated>
     <summary type="html">Oxygen Forensic Detective 19.0 扩展了 Android 和 iOS 设备数据提取能力，新增 AI 增强 OCR、ChatGPT 数据导入、XChat 解析及更多计算机取证数据支持。</summary>
-  </entry>
-  <entry>
-    <title>Windows Server 2025 OVF (2026 年 12 月更新) - VMware 虚拟机模板</title>
-    <link href="https://sysin.org/blog/windows-server-2025-ovf/?utm_source=atom"/>
-    <id>https://sysin.org/blog/windows-server-2025-ovf/</id>
-    <published>2026-12-10T01:15:25.000Z</published>
-    <updated>2026-12-18T08:35:14.660Z</updated>
-    <summary type="html">Windows Server 2025 Datacenter x64 OVF for VMware ESXi/Workstation/Fusion, updated Dec 2026 (sysin)</summary>
   </entry>
 </feed>

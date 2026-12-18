@@ -12,8 +12,15 @@
     </image>
     <atom:link href="https://sysin.org/rss.xml" rel="self" type="application/rss+xml"/>
     <description>专注于操作系统级和 IT 专业类软件产品分享和技术研究</description>
-    <pubDate>Fri, 18 Dec 2026 01:16:10 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 08:48:21 GMT</pubDate>
     <generator>sysin.org</generator>
+    <item>
+      <title>VMware vCenter Server 8.0U3n 发布 - 集中管理 vSphere 环境</title>
+      <link>https://sysin.org/blog/vmware-vcenter-8-u3/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/vmware-vcenter-8-u3/</guid>
+      <pubDate>Fri, 18 Dec 2026 01:18:08 GMT</pubDate>
+      <description>VMware vCenter Server 8.0U3 提供强大的数据中心集中管理能力。支持近乎零停机的版本更新、增强型 vLCM 镜像定制与 AI/GPU 算力集群监控，全面提升企业虚拟化基础设施的运维效率与可靠性。</description>
+    </item>
     <item>
       <title>VMware Workstation Pro 26H2 macOS Unlocker &amp; OEM BIOS 2.7 for Linux 定制版</title>
       <link>https://sysin.org/blog/vmware-workstation-unlocker-linux/?utm_source=rss</link>
@@ -216,13 +223,6 @@
       <guid>https://sysin.org/blog/oxygen-forensic-detective-19/</guid>
       <pubDate>Thu, 10 Dec 2026 01:18:02 GMT</pubDate>
       <description>Oxygen Forensic Detective 19.0 扩展了 Android 和 iOS 设备数据提取能力，新增 AI 增强 OCR、ChatGPT 数据导入、XChat 解析及更多计算机取证数据支持。</description>
-    </item>
-    <item>
-      <title>Windows Server 2025 OVF (2026 年 12 月更新) - VMware 虚拟机模板</title>
-      <link>https://sysin.org/blog/windows-server-2025-ovf/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/windows-server-2025-ovf/</guid>
-      <pubDate>Thu, 10 Dec 2026 01:15:25 GMT</pubDate>
-      <description>Windows Server 2025 Datacenter x64 OVF for VMware ESXi/Workstation/Fusion, updated Dec 2026 (sysin)</description>
     </item>
   </channel>
 </rss>

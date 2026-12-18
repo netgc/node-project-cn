@@ -1,9 +1,9 @@
+https://sysin.org/blog/vmware-vcenter-8-u3/
 https://sysin.org/blog/windows-server-2022-ovf/
 https://sysin.org/blog/windows-server-2016-ovf/
 https://sysin.org/blog/windows-server-2025-ovf/
 https://sysin.org/blog/windows-server-2019-ovf/
 https://sysin.org/blog/vmware-vsphere-8-u3/
-https://sysin.org/blog/vmware-vcenter-8-u3/
 https://sysin.org/blog/vmware-vcenter-8-ovf/
 https://sysin.org/blog/vmware-workstation-unlocker-linux/
 https://sysin.org/blog/vmware-workstation-unlocker-windows/
