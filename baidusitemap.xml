@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://sysin.org/blog/macos-sonoma/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/macos-sonoma-boot-iso/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/gitea-enterprise/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/apple-safari-27/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/macos-sequoia-boot-iso/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/macos-tahoe-boot-iso/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/macos-golden-gate-boot-iso/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/macos-sequoia/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/macos-tahoe/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/macos-golden-gate/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
     <loc>https://sysin.org/blog/cyber-triage-4/</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -161,10 +201,6 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://sysin.org/blog/gitea-enterprise/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
     <loc>https://sysin.org/blog/nessus-auto-install-for-windows/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
@@ -178,34 +214,6 @@
   </url>
   <url>
     <loc>https://sysin.org/blog/nessus-auto-install-for-macos/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/macos-golden-gate-boot-iso/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/macos-golden-gate/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/macos-tahoe-boot-iso/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/macos-tahoe/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/macos-sequoia-boot-iso/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/macos-sequoia/</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/apple-safari-27/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
@@ -1263,14 +1271,6 @@
   <url>
     <loc>https://sysin.org/blog/binary-ninja/</loc>
     <lastmod>2026-08-10</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/macos-sonoma-boot-iso/</loc>
-    <lastmod>2026-08-07</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/macos-sonoma/</loc>
-    <lastmod>2026-08-07</lastmod>
   </url>
   <url>
     <loc>https://sysin.org/blog/cisco-asr-1000/</loc>

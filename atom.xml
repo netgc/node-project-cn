@@ -3,12 +3,92 @@
   <title>sysin</title><icon>https://sysin.org/img/favicon.png</icon><subtitle>SYStem INside | 软件技术</subtitle>
   <link href="https://sysin.org/atom.xml" rel="self"/>
   <link href="https://sysin.org/"/>
-  <updated>2026-12-21T07:47:18.800Z</updated>
+  <updated>2026-12-22T01:35:35.576Z</updated>
   <id>https://sysin.org/</id>
   <author>
     <name>sysin</name><email>e-mail_address</email>
   </author>
   <generator uri="https://sysin.org/">sysin</generator>
+  <entry>
+    <title>macOS Golden Gate 27.3.1 (26C91) Boot ISO 原版可引导映像下载</title>
+    <link href="https://sysin.org/blog/macos-golden-gate-boot-iso/?utm_source=atom"/>
+    <id>https://sysin.org/blog/macos-golden-gate-boot-iso/</id>
+    <published>2026-12-22T01:08:36.000Z</published>
+    <updated>2026-12-22T01:35:35.576Z</updated>
+    <summary type="html">最新版的 macOS Golden Gate 27 ISO，既可以拖拽到 Applications（应用程序）下直接安装，也可以制作启动 U 盘安装，或者在虚拟机中启动安装。另外也支持在 Windows 和 Linux 中创建可引导介质。</summary>
+  </entry>
+  <entry>
+    <title>macOS Golden Gate 27.3.1 (26C91) 正式版 DMG、ISO、IPSW 下载</title>
+    <link href="https://sysin.org/blog/macos-golden-gate/?utm_source=atom"/>
+    <id>https://sysin.org/blog/macos-golden-gate/</id>
+    <published>2026-12-22T01:08:26.000Z</published>
+    <updated>2026-12-22T01:35:35.574Z</updated>
+    <summary type="html">macOS Golden Gate 聚焦 Apple Intelligence、Siri AI 和系统体验升级，国行 Apple 智能抢先体验，开启 Mac AI 新时代。</summary>
+  </entry>
+  <entry>
+    <title>macOS Tahoe 26.7.5 (25G450) Boot ISO 原版可引导映像下载</title>
+    <link href="https://sysin.org/blog/macos-tahoe-boot-iso/?utm_source=atom"/>
+    <id>https://sysin.org/blog/macos-tahoe-boot-iso/</id>
+    <published>2026-12-22T01:06:36.000Z</published>
+    <updated>2026-12-22T01:35:35.577Z</updated>
+    <summary type="html">最新版 macOS Tahoe 26 ISO，既可以拖拽到 Applications（应用程序）下直接安装，也可以制作启动 U 盘安装，或者在虚拟机中启动安装。另外也支持在 Windows 和 Linux 中创建可引导介质。</summary>
+  </entry>
+  <entry>
+    <title>macOS Tahoe 26.7.5 (25G450) 正式版 DMG、ISO、IPSW 下载</title>
+    <link href="https://sysin.org/blog/macos-tahoe/?utm_source=atom"/>
+    <id>https://sysin.org/blog/macos-tahoe/</id>
+    <published>2026-12-22T01:06:26.000Z</published>
+    <updated>2026-12-22T01:35:35.576Z</updated>
+    <summary type="html">macOS Tahoe 采用全新 Liquid Glass 设计，电话 app 和实时活动带来新连续互通体验，聚焦搜索迎来迄今最大更新，让 Mac 更强大、更高效、更智能。</summary>
+  </entry>
+  <entry>
+    <title>macOS Sequoia 15.8.5 (24H350) Boot ISO 原版可引导映像下载</title>
+    <link href="https://sysin.org/blog/macos-sequoia-boot-iso/?utm_source=atom"/>
+    <id>https://sysin.org/blog/macos-sequoia-boot-iso/</id>
+    <published>2026-12-22T01:05:20.000Z</published>
+    <updated>2026-12-22T01:35:35.666Z</updated>
+    <summary type="html">最新版 macOS Sequoia 15 ISO，既可以拖拽到 Applications（应用程序）下直接安装，也可以制作启动 U 盘安装，或者在虚拟机中启动安装。另外也支持在 Windows 和 Linux 中创建可引导介质。</summary>
+  </entry>
+  <entry>
+    <title>macOS Sequoia 15.8.5 (24H350) 正式版 DMG、ISO、IPSW 下载</title>
+    <link href="https://sysin.org/blog/macos-sequoia/?utm_source=atom"/>
+    <id>https://sysin.org/blog/macos-sequoia/</id>
+    <published>2026-12-22T01:05:10.000Z</published>
+    <updated>2026-12-22T01:35:35.576Z</updated>
+    <summary type="html">macOS Sequoia 带来最新连续互通功能 iPhone 镜像，Safari 浏览器重大更新，Apple Intelligence 掀开 AI 新篇章，排布窗口的新方式、全新密码 app 等众多全新功能令 Mac 使用体验再升级。</summary>
+  </entry>
+  <entry>
+    <title>Apple Safari 27.3.1 - macOS 专属浏览器</title>
+    <link href="https://sysin.org/blog/apple-safari-27/?utm_source=atom"/>
+    <id>https://sysin.org/blog/apple-safari-27/</id>
+    <published>2026-12-22T01:01:27.000Z</published>
+    <updated>2026-12-22T01:35:43.610Z</updated>
+    <summary type="html">无论在哪种 Apple 设备上，用 Safari 27 浏览器上网都再好不过。它带来健全的自定选项、强大的隐私保护功能，以及傲人的电池续航，让你随时都能自如地浏览网络。至于速度，这款飞快的浏览器更再次超越自我。</summary>
+  </entry>
+  <entry>
+    <title>macOS Sonoma 14.8.10 (23J643) Boot ISO 原版可引导映像下载</title>
+    <link href="https://sysin.org/blog/macos-sonoma-boot-iso/?utm_source=atom"/>
+    <id>https://sysin.org/blog/macos-sonoma-boot-iso/</id>
+    <published>2026-12-22T01:01:20.000Z</published>
+    <updated>2026-12-22T02:00:09.326Z</updated>
+    <summary type="html">最新版 macOS Sonoma 14 ISO，既可以拖拽到 Applications（应用程序）下直接安装，也可以制作启动 U 盘安装，或者在虚拟机中启动安装。另外也支持在 Windows 和 Linux 中创建可引导介质。</summary>
+  </entry>
+  <entry>
+    <title>macOS Sonoma 14.8.10 (23J643) 正式版 ISO、IPSW、PKG 下载</title>
+    <link href="https://sysin.org/blog/macos-sonoma/?utm_source=atom"/>
+    <id>https://sysin.org/blog/macos-sonoma/</id>
+    <published>2026-12-22T01:01:10.000Z</published>
+    <updated>2026-12-22T02:00:18.974Z</updated>
+    <summary type="html">macOS Sonoma 隆重推出更多利用小组件进行个性化设置的方式、令人眼前一亮的全新屏幕保护、Safari 浏览器和视频会议的重大更新，以及经优化的游戏体验——Tim Cook 让 Mac 体验远胜以往。</summary>
+  </entry>
+  <entry>
+    <title>Gitea Enterprise 28.5 (Linux, FreeBSD, macOS, Windows) - 本地部署的企业级 Git 服务</title>
+    <link href="https://sysin.org/blog/gitea-enterprise/?utm_source=atom"/>
+    <id>https://sysin.org/blog/gitea-enterprise/</id>
+    <published>2026-12-22T01:00:55.000Z</published>
+    <updated>2026-12-22T01:49:48.673Z</updated>
+    <summary type="html">Gitea Enterprise 是基于开源 Gitea 项目开发的增强版，主要增强了企业级的高可用架构、精细化的企业安全审计（如审计日志、高级权限控制）以及官方提供的商业技术支持。</summary>
+  </entry>
   <entry>
     <title>Cisco Nexus 9000v Switch, NX-OS Release 10.7(1)F</title>
     <link href="https://sysin.org/blog/cisco-nexus-9000v/?utm_source=atom"/>
@@ -168,85 +248,5 @@
     <published>2026-12-17T01:10:23.000Z</published>
     <updated>2026-12-21T07:39:35.425Z</updated>
     <summary type="html">Cisco ASA 防火墙平台，提供状态检测防火墙、NAT、VPN、访问控制、高可用及安全策略管理功能，为企业网络边界、数据中心和远程访问场景提供可靠的安全防护能力。</summary>
-  </entry>
-  <entry>
-    <title>Microsoft Office LTSC 2024 for Mac 16.118 - 文档、电子表格、演示文稿和电子邮件</title>
-    <link href="https://sysin.org/blog/office-2024-for-mac/?utm_source=atom"/>
-    <id>https://sysin.org/blog/office-2024-for-mac/</id>
-    <published>2026-12-16T01:16:24.000Z</published>
-    <updated>2026-12-19T06:22:41.784Z</updated>
-    <summary type="html">Office LTSC for Mac 2024 是微软面向企业和组织推出的 macOS 长期服务版 Office 套件，包含 Word、Excel、PowerPoint、Outlook 和 OneNote，采用批量许可授权，提供 5 年主流支持，适用于需要长期稳定运行的 Mac 环境。</summary>
-  </entry>
-  <entry>
-    <title>Microsoft Office LTSC 2021 for Mac 16.118 - 文档、电子表格、演示文稿和电子邮件</title>
-    <link href="https://sysin.org/blog/office-2021-for-mac/?utm_source=atom"/>
-    <id>https://sysin.org/blog/office-2021-for-mac/</id>
-    <published>2026-12-16T01:16:21.000Z</published>
-    <updated>2026-12-19T06:22:35.305Z</updated>
-    <summary type="html">Office LTSC for Mac 2021 是微软面向企业和组织推出的 macOS 长期服务版 Office 套件，包含 Word、Excel、PowerPoint、Outlook 和 OneNote，采用批量许可授权，提供长期安全更新，适用于企业、教育及长期稳定运行的 Mac 环境。</summary>
-  </entry>
-  <entry>
-    <title>WPS Office for Windows 2026 冬季更新 12.1.0.30323 - 写作、表格、PPT 和 PDF 编辑</title>
-    <link href="https://sysin.org/blog/wps-for-win/?utm_source=atom"/>
-    <id>https://sysin.org/blog/wps-for-win/</id>
-    <published>2026-12-16T01:12:05.000Z</published>
-    <updated>2026-12-16T01:12:05.000Z</updated>
-    <summary type="html">WPS Office 是一款免费、高效的办公软件套件，兼具智能化功能、流畅体验，并与 Microsoft Office 格式无缝兼容，轻松满足文档、表格和演示等办公需求。</summary>
-  </entry>
-  <entry>
-    <title>Studio 3T 2026.17 (macOS, Linux, Windows) - MongoDB 的终极 GUI、IDE 和 客户端</title>
-    <link href="https://sysin.org/blog/studio-3t/?utm_source=atom"/>
-    <id>https://sysin.org/blog/studio-3t/</id>
-    <published>2026-12-16T01:12:00.000Z</published>
-    <updated>2026-12-16T01:12:00.000Z</updated>
-    <summary type="html">Studio 3T 是专为 MongoDB 打造的全功能 GUI、IDE 和客户端，提供完整的 MongoDB 开发与管理体验，适用于 Atlas 及任何 MongoDB 部署环境。</summary>
-  </entry>
-  <entry>
-    <title>HPE SPP 2026.11.00.00 - HPE 服务器固件、驱动程序和系统软件包</title>
-    <link href="https://sysin.org/blog/hpe-spp/?utm_source=atom"/>
-    <id>https://sysin.org/blog/hpe-spp/</id>
-    <published>2026-12-16T01:07:06.000Z</published>
-    <updated>2026-12-19T03:20:48.586Z</updated>
-    <summary type="html">HPE SPP 是慧与公司专为其 ProLiant 服务器系列提供的一个集成软件包。它包含了固件、驱动程序以及系统软件的集合，旨在帮助用户统一地更新和维护服务器环境。</summary>
-  </entry>
-  <entry>
-    <title>Xcode 27.3 (27C47) 发布 - 全新智能框架与先进工具为 App 开发提速</title>
-    <link href="https://sysin.org/blog/apple-xcode-27/?utm_source=atom"/>
-    <id>https://sysin.org/blog/apple-xcode-27/</id>
-    <published>2026-12-15T01:28:38.000Z</published>
-    <updated>2026-12-15T01:28:38.000Z</updated>
-    <summary type="html">​Xcode 27 新增 API 可集成 AI 模型与拓展的智能体编程能力，直接将当前优秀的模型和智能体的强大功能全面整合进开发者的工作流。</summary>
-  </entry>
-  <entry>
-    <title>Gitea Enterprise 28.4.5 (Linux, FreeBSD, macOS, Windows) - 本地部署的企业级 Git 服务</title>
-    <link href="https://sysin.org/blog/gitea-enterprise/?utm_source=atom"/>
-    <id>https://sysin.org/blog/gitea-enterprise/</id>
-    <published>2026-12-15T01:15:55.000Z</published>
-    <updated>2026-12-15T01:15:55.000Z</updated>
-    <summary type="html">Gitea Enterprise 是基于开源 Gitea 项目开发的增强版，主要增强了企业级的高可用架构、精细化的企业安全审计（如审计日志、高级权限控制）以及官方提供的商业技术支持。</summary>
-  </entry>
-  <entry>
-    <title>Windows Server 2025 OVF (2026 年 12 月更新) - VMware 虚拟机模板</title>
-    <link href="https://sysin.org/blog/windows-server-2025-ovf/?utm_source=atom"/>
-    <id>https://sysin.org/blog/windows-server-2025-ovf/</id>
-    <published>2026-12-15T01:15:25.000Z</published>
-    <updated>2026-12-21T06:48:57.409Z</updated>
-    <summary type="html">Windows Server 2025 Datacenter x64 OVF for VMware ESXi/Workstation/Fusion, updated Dec 2026 (sysin)</summary>
-  </entry>
-  <entry>
-    <title>Windows Server 2025 中文版、英文版下载 (2026 年 12 月更新)</title>
-    <link href="https://sysin.org/blog/windows-server-2025/?utm_source=atom"/>
-    <id>https://sysin.org/blog/windows-server-2025/</id>
-    <published>2026-12-15T01:15:05.000Z</published>
-    <updated>2026-12-21T06:44:19.531Z</updated>
-    <summary type="html">Windows Server 2025 让您为将来做好准备，同时提供目前所需的安全性、性能和灵活性。通过更轻松的网络连接、更快的存储和满足您需求的混合云功能提高工作效率。凭借前瞻性的安全性和 AI 就绪型计算，领先于未来的发展。</summary>
-  </entry>
-  <entry>
-    <title>Nessus 10.12 Auto Installer for Windows - Nessus 自动化安装程序 (updated Dec 2026)</title>
-    <link href="https://sysin.org/blog/nessus-auto-install-for-windows/?utm_source=atom"/>
-    <id>https://sysin.org/blog/nessus-auto-install-for-windows/</id>
-    <published>2026-12-15T01:13:30.000Z</published>
-    <updated>2026-12-15T01:13:30.000Z</updated>
-    <summary type="html">适用于 Windows 系统的 Nessus 自动化安装程序，一键部署，无需繁琐配置，立即开启专业漏洞扫描。</summary>
   </entry>
 </feed>

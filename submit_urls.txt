@@ -1,3 +1,13 @@
+https://sysin.org/blog/macos-sonoma/
+https://sysin.org/blog/macos-sonoma-boot-iso/
+https://sysin.org/blog/gitea-enterprise/
+https://sysin.org/blog/apple-safari-27/
+https://sysin.org/blog/macos-sequoia-boot-iso/
+https://sysin.org/blog/macos-tahoe-boot-iso/
+https://sysin.org/blog/macos-golden-gate-boot-iso/
+https://sysin.org/blog/macos-sequoia/
+https://sysin.org/blog/macos-tahoe/
+https://sysin.org/blog/macos-golden-gate/
 https://sysin.org/blog/cyber-triage-4/
 https://sysin.org/blog/cisco-nexus-9000/
 https://sysin.org/blog/cisco-nexus-9000v/
@@ -8,13 +18,3 @@ https://sysin.org/blog/cisco-catalyst-9800-cl/
 https://sysin.org/blog/cisco-catalyst-9800/
 https://sysin.org/blog/windows-server-2025-ovf/
 https://sysin.org/blog/windows-server-2022-ovf/
-https://sysin.org/blog/windows-server-2016-ovf/
-https://sysin.org/blog/windows-server-2019-ovf/
-https://sysin.org/blog/windows-server-2019/
-https://sysin.org/blog/windows-server-2016/
-https://sysin.org/blog/windows-server-2025/
-https://sysin.org/blog/windows-server-2022/
-https://sysin.org/blog/windows-11/
-https://sysin.org/blog/windows-11-no-tpm/
-https://sysin.org/blog/zerto-10/
-https://sysin.org/blog/splunk-10/
