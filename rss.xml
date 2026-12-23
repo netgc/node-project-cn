@@ -12,8 +12,15 @@
     </image>
     <atom:link href="https://sysin.org/rss.xml" rel="self" type="application/rss+xml"/>
     <description>专注于操作系统级和 IT 专业类软件产品分享和技术研究</description>
-    <pubDate>Tue, 22 Dec 2026 01:08:36 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 03:22:48 GMT</pubDate>
     <generator>sysin.org</generator>
+    <item>
+      <title>Kali Linux 2026.4 发布 - 领先的渗透测试发行版</title>
+      <link>https://sysin.org/blog/kali-linux/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/kali-linux/</guid>
+      <pubDate>Wed, 23 Dec 2026 01:18:00 GMT</pubDate>
+      <description>Kali Linux 2026 是基于 Debian 的 Linux 发行版，旨在进行高级渗透测试和安全审核。</description>
+    </item>
     <item>
       <title>macOS Golden Gate 27.3.1 (26C91) Boot ISO 原版可引导映像下载</title>
       <link>https://sysin.org/blog/macos-golden-gate-boot-iso/?utm_source=rss</link>
@@ -216,13 +223,6 @@
       <guid>https://sysin.org/blog/vmware-fusion/</guid>
       <pubDate>Fri, 18 Dec 2026 01:15:00 GMT</pubDate>
       <description>使用最新的 VMware Fusion 26H2 在虚拟机 (VM) 中运行 Windows、Linux、容器、Kubernetes 等而无需重新启动，充分利用 Mac 的强大功能。</description>
-    </item>
-    <item>
-      <title>Cisco ASA 9.24.15 - 思科自适应安全设备 (ASA) 软件</title>
-      <link>https://sysin.org/blog/cisco-asa/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/cisco-asa/</guid>
-      <pubDate>Thu, 17 Dec 2026 01:10:23 GMT</pubDate>
-      <description>Cisco ASA 防火墙平台，提供状态检测防火墙、NAT、VPN、访问控制、高可用及安全策略管理功能，为企业网络边界、数据中心和远程访问场景提供可靠的安全防护能力。</description>
     </item>
   </channel>
 </rss>

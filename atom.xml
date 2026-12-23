@@ -3,12 +3,20 @@
   <title>sysin</title><icon>https://sysin.org/img/favicon.png</icon><subtitle>SYStem INside | 软件技术</subtitle>
   <link href="https://sysin.org/atom.xml" rel="self"/>
   <link href="https://sysin.org/"/>
-  <updated>2026-12-22T01:08:36.000Z</updated>
+  <updated>2026-12-23T03:22:48.955Z</updated>
   <id>https://sysin.org/</id>
   <author>
     <name>sysin</name><email>e-mail_address</email>
   </author>
   <generator uri="https://sysin.org/">sysin</generator>
+  <entry>
+    <title>Kali Linux 2026.4 发布 - 领先的渗透测试发行版</title>
+    <link href="https://sysin.org/blog/kali-linux/?utm_source=atom"/>
+    <id>https://sysin.org/blog/kali-linux/</id>
+    <published>2026-12-23T01:18:00.000Z</published>
+    <updated>2026-12-23T03:22:48.955Z</updated>
+    <summary type="html">Kali Linux 2026 是基于 Debian 的 Linux 发行版，旨在进行高级渗透测试和安全审核。</summary>
+  </entry>
   <entry>
     <title>macOS Golden Gate 27.3.1 (26C91) Boot ISO 原版可引导映像下载</title>
     <link href="https://sysin.org/blog/macos-golden-gate-boot-iso/?utm_source=atom"/>
@@ -240,13 +248,5 @@
     <published>2026-12-18T01:15:00.000Z</published>
     <updated>2026-12-18T01:15:00.000Z</updated>
     <summary type="html">使用最新的 VMware Fusion 26H2 在虚拟机 (VM) 中运行 Windows、Linux、容器、Kubernetes 等而无需重新启动，充分利用 Mac 的强大功能。</summary>
-  </entry>
-  <entry>
-    <title>Cisco ASA 9.24.15 - 思科自适应安全设备 (ASA) 软件</title>
-    <link href="https://sysin.org/blog/cisco-asa/?utm_source=atom"/>
-    <id>https://sysin.org/blog/cisco-asa/</id>
-    <published>2026-12-17T01:10:23.000Z</published>
-    <updated>2026-12-17T01:10:23.000Z</updated>
-    <summary type="html">Cisco ASA 防火墙平台，提供状态检测防火墙、NAT、VPN、访问控制、高可用及安全策略管理功能，为企业网络边界、数据中心和远程访问场景提供可靠的安全防护能力。</summary>
   </entry>
 </feed>

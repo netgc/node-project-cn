@@ -1,3 +1,4 @@
+https://sysin.org/blog/kali-linux/
 https://sysin.org/blog/macos-sonoma/
 https://sysin.org/blog/macos-sequoia/
 https://sysin.org/blog/macos-tahoe/
@@ -17,4 +18,3 @@ https://sysin.org/blog/windows-server-2016/
 https://sysin.org/blog/cisco-catalyst-9800-cl/
 https://sysin.org/blog/cisco-catalyst-9800/
 https://sysin.org/blog/gitea/
-https://sysin.org/blog/vmware-vcenter-8-ovf/
