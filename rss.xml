@@ -12,8 +12,22 @@
     </image>
     <atom:link href="https://sysin.org/rss.xml" rel="self" type="application/rss+xml"/>
     <description>专注于操作系统级和 IT 专业类软件产品分享和技术研究</description>
-    <pubDate>Wed, 23 Dec 2026 03:22:48 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 03:06:48 GMT</pubDate>
     <generator>sysin.org</generator>
+    <item>
+      <title>Cisco Secure Firewall Management Center Virtual 10.1.5 - 思科防火墙管理中心 (FMCv)</title>
+      <link>https://sysin.org/blog/cisco-fmc-10/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/cisco-fmc-10/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:17:10 GMT</pubDate>
+      <description>Cisco FMCv 10 重新设计管理界面，新增多用户协同编辑访问控制策略和全新解密策略界面，增强 EVE 威胁检测、动态安全策略及设备升级管理，并支持 OpenStack Caracal。</description>
+    </item>
+    <item>
+      <title>Cisco Secure Firewall Threat Defense Virtual 10.1.5 - 思科下一代防火墙虚拟设备 (FTDv)</title>
+      <link>https://sysin.org/blog/cisco-firepower-10/?utm_source=rss</link>
+      <guid>https://sysin.org/blog/cisco-firepower-10/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:15:10 GMT</pubDate>
+      <description>适用于私有云的 Cisco Secure Firewall Threat Defense Virtual，保护您的私有云环境的动态安全，通过统一策略控制、集中管理和高级威胁防御，在领先的私有云环境中保护您的应用和数据。</description>
+    </item>
     <item>
       <title>Kali Linux 2026.4 发布 - 领先的渗透测试发行版</title>
       <link>https://sysin.org/blog/kali-linux/?utm_source=rss</link>
@@ -209,20 +223,6 @@
       <guid>https://sysin.org/blog/vmware-workstation/</guid>
       <pubDate>Fri, 18 Dec 2026 01:16:00 GMT</pubDate>
       <description>VMware Workstation Pro 26H2 现在免费！VMware Workstation Pro 是行业标准桌面 Hypervisor，使用它可在 Windows 或 Linux 桌面上运行 Windows、Linux 和 BSD 虚拟机。</description>
-    </item>
-    <item>
-      <title>VMware Fusion 26H2 OEM BIOS 2.7 定制版</title>
-      <link>https://sysin.org/blog/vmware-fusion-oem/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vmware-fusion-oem/</guid>
-      <pubDate>Fri, 18 Dec 2026 01:15:05 GMT</pubDate>
-      <description>VMware Fusion 26H2 OEM BIOS 2.7 定制版在原版 App 中集成 OEM BIOS，是在 macOS 中运行 Windows 虚拟机的最佳方式。</description>
-    </item>
-    <item>
-      <title>VMware Fusion 26H2 for Mac - 领先的免费桌面虚拟化软件</title>
-      <link>https://sysin.org/blog/vmware-fusion/?utm_source=rss</link>
-      <guid>https://sysin.org/blog/vmware-fusion/</guid>
-      <pubDate>Fri, 18 Dec 2026 01:15:00 GMT</pubDate>
-      <description>使用最新的 VMware Fusion 26H2 在虚拟机 (VM) 中运行 Windows、Linux、容器、Kubernetes 等而无需重新启动，充分利用 Mac 的强大功能。</description>
     </item>
   </channel>
 </rss>
