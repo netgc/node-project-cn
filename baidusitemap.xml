@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://sysin.org/blog/cisco-isr-1000/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://sysin.org/blog/vmware-esxi-9-oem/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
     <loc>https://sysin.org/blog/oxygen-forensic-detective-19/</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
@@ -498,10 +506,6 @@
   </url>
   <url>
     <loc>https://sysin.org/blog/vmware-esxi-9-sysin/</loc>
-    <lastmod>2026-11-25</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/vmware-esxi-9-oem/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
@@ -1054,10 +1058,6 @@
   </url>
   <url>
     <loc>https://sysin.org/blog/cisco-firepower-1000/</loc>
-    <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://sysin.org/blog/cisco-isr-1000/</loc>
     <lastmod>2026-09-22</lastmod>
   </url>
   <url>

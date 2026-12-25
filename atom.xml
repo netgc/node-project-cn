@@ -3,12 +3,20 @@
   <title>sysin</title><icon>https://sysin.org/img/favicon.png</icon><subtitle>SYStem INside | 软件技术</subtitle>
   <link href="https://sysin.org/atom.xml" rel="self"/>
   <link href="https://sysin.org/"/>
-  <updated>2026-12-24T03:06:48.034Z</updated>
+  <updated>2026-12-25T03:33:25.628Z</updated>
   <id>https://sysin.org/</id>
   <author>
     <name>sysin</name><email>e-mail_address</email>
   </author>
   <generator uri="https://sysin.org/">sysin</generator>
+  <entry>
+    <title>Cisco ISR 1000 Series IOS XE 26.2.2 GA - 思科 1000 系列路由器系统软件</title>
+    <link href="https://sysin.org/blog/cisco-isr-1000/?utm_source=atom"/>
+    <id>https://sysin.org/blog/cisco-isr-1000/</id>
+    <published>2026-12-25T01:18:38.000Z</published>
+    <updated>2026-12-25T03:33:25.628Z</updated>
+    <summary type="html">思科 1000 系列集成多业务路由器 (ISR) 是便于部署和管理的非模块化高性能路由器。该系列路由器体积虽小但功能强大，可提供高度安全的宽带、城域以太网和无线局域网连接。</summary>
+  </entry>
   <entry>
     <title>Cisco Secure Firewall Management Center Virtual 10.1.5 - 思科防火墙管理中心 (FMCv)</title>
     <link href="https://sysin.org/blog/cisco-fmc-10/?utm_source=atom"/>
@@ -240,13 +248,5 @@
     <published>2026-12-18T01:16:05.000Z</published>
     <updated>2026-12-18T01:16:05.000Z</updated>
     <summary type="html">最新 VMware Workstation 定制版发布！macOS Unlocker 支持 macOS Tohoe，Dell 2.7 BIOS EFI64 ROM 支持 Windows Server 2025。</summary>
-  </entry>
-  <entry>
-    <title>VMware Workstation Pro 26H2 发布 - 领先的免费桌面虚拟化软件</title>
-    <link href="https://sysin.org/blog/vmware-workstation/?utm_source=atom"/>
-    <id>https://sysin.org/blog/vmware-workstation/</id>
-    <published>2026-12-18T01:16:00.000Z</published>
-    <updated>2026-12-18T01:16:00.000Z</updated>
-    <summary type="html">VMware Workstation Pro 26H2 现在免费！VMware Workstation Pro 是行业标准桌面 Hypervisor，使用它可在 Windows 或 Linux 桌面上运行 Windows、Linux 和 BSD 虚拟机。</summary>
   </entry>
 </feed>
