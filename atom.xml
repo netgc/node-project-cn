@@ -1,250 +1,250 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>sysin</title><icon>https://sysin.org/img/favicon.png</icon><subtitle>SYStem INside | 软件技术</subtitle>
-  <link href="https://sysin.org/atom.xml" rel="self"/>
-  <link href="https://sysin.org/"/>
+  <title>sysin</title><icon>https://sysin.cn/img/favicon.png</icon><subtitle>软件技术 | SYStem INside</subtitle>
+  <link href="https://sysin.cn/atom.xml" rel="self"/>
+  <link href="https://sysin.cn/"/>
   <updated>2026-12-25T01:18:38.000Z</updated>
-  <id>https://sysin.org/</id>
+  <id>https://sysin.cn/</id>
   <author>
     <name>sysin</name><email>e-mail_address</email>
   </author>
   <generator uri="https://sysin.org/">sysin</generator>
   <entry>
     <title>Cisco ISR 1000 Series IOS XE 26.2.2 GA - 思科 1000 系列路由器系统软件</title>
-    <link href="https://sysin.org/blog/cisco-isr-1000/?utm_source=atom"/>
-    <id>https://sysin.org/blog/cisco-isr-1000/</id>
+    <link href="https://sysin.cn/blog/cisco-isr-1000/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/cisco-isr-1000/</id>
     <published>2026-12-25T01:18:38.000Z</published>
     <updated>2026-12-25T01:18:38.000Z</updated>
     <summary type="html">思科 1000 系列集成多业务路由器 (ISR) 是便于部署和管理的非模块化高性能路由器。该系列路由器体积虽小但功能强大，可提供高度安全的宽带、城域以太网和无线局域网连接。</summary>
   </entry>
   <entry>
     <title>Cisco Secure Firewall Management Center Virtual 10.1.5 - 思科防火墙管理中心 (FMCv)</title>
-    <link href="https://sysin.org/blog/cisco-fmc-10/?utm_source=atom"/>
-    <id>https://sysin.org/blog/cisco-fmc-10/</id>
+    <link href="https://sysin.cn/blog/cisco-fmc-10/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/cisco-fmc-10/</id>
     <published>2026-12-24T01:17:10.000Z</published>
     <updated>2026-12-24T01:17:10.000Z</updated>
     <summary type="html">Cisco FMCv 10 重新设计管理界面，新增多用户协同编辑访问控制策略和全新解密策略界面，增强 EVE 威胁检测、动态安全策略及设备升级管理，并支持 OpenStack Caracal。</summary>
   </entry>
   <entry>
     <title>Cisco Secure Firewall Threat Defense Virtual 10.1.5 - 思科下一代防火墙虚拟设备 (FTDv)</title>
-    <link href="https://sysin.org/blog/cisco-firepower-10/?utm_source=atom"/>
-    <id>https://sysin.org/blog/cisco-firepower-10/</id>
+    <link href="https://sysin.cn/blog/cisco-firepower-10/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/cisco-firepower-10/</id>
     <published>2026-12-24T01:15:10.000Z</published>
     <updated>2026-12-24T01:15:10.000Z</updated>
     <summary type="html">适用于私有云的 Cisco Secure Firewall Threat Defense Virtual，保护您的私有云环境的动态安全，通过统一策略控制、集中管理和高级威胁防御，在领先的私有云环境中保护您的应用和数据。</summary>
   </entry>
   <entry>
     <title>Kali Linux 2026.4 发布 - 领先的渗透测试发行版</title>
-    <link href="https://sysin.org/blog/kali-linux/?utm_source=atom"/>
-    <id>https://sysin.org/blog/kali-linux/</id>
+    <link href="https://sysin.cn/blog/kali-linux/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/kali-linux/</id>
     <published>2026-12-23T01:18:00.000Z</published>
-    <updated>2026-12-25T06:12:06.737Z</updated>
+    <updated>2026-12-25T06:16:00.088Z</updated>
     <summary type="html">Kali Linux 2026 是基于 Debian 的 Linux 发行版，旨在进行高级渗透测试和安全审核。Kali Linux 包含数百种工具，可用于各种信息安全任务，例如渗透测试，安全研究，计算机取证和逆向工程。</summary>
   </entry>
   <entry>
     <title>macOS Golden Gate 27.3.1 (26C91) Boot ISO 原版可引导映像下载</title>
-    <link href="https://sysin.org/blog/macos-golden-gate-boot-iso/?utm_source=atom"/>
-    <id>https://sysin.org/blog/macos-golden-gate-boot-iso/</id>
+    <link href="https://sysin.cn/blog/macos-golden-gate-boot-iso/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/macos-golden-gate-boot-iso/</id>
     <published>2026-12-22T01:08:36.000Z</published>
     <updated>2026-12-22T01:08:36.000Z</updated>
     <summary type="html">最新版的 macOS Golden Gate 27 ISO，既可以拖拽到 Applications（应用程序）下直接安装，也可以制作启动 U 盘安装，或者在虚拟机中启动安装。另外也支持在 Windows 和 Linux 中创建可引导介质。</summary>
   </entry>
   <entry>
     <title>macOS Golden Gate 27.3.1 (26C91) 正式版 DMG、ISO、IPSW 下载</title>
-    <link href="https://sysin.org/blog/macos-golden-gate/?utm_source=atom"/>
-    <id>https://sysin.org/blog/macos-golden-gate/</id>
+    <link href="https://sysin.cn/blog/macos-golden-gate/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/macos-golden-gate/</id>
     <published>2026-12-22T01:08:26.000Z</published>
     <updated>2026-12-22T01:08:26.000Z</updated>
     <summary type="html">macOS Golden Gate 聚焦 Apple Intelligence、Siri AI 和系统体验升级，国行 Apple 智能抢先体验，开启 Mac AI 新时代。</summary>
   </entry>
   <entry>
     <title>macOS Tahoe 26.7.5 (25G450) Boot ISO 原版可引导映像下载</title>
-    <link href="https://sysin.org/blog/macos-tahoe-boot-iso/?utm_source=atom"/>
-    <id>https://sysin.org/blog/macos-tahoe-boot-iso/</id>
+    <link href="https://sysin.cn/blog/macos-tahoe-boot-iso/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/macos-tahoe-boot-iso/</id>
     <published>2026-12-22T01:06:36.000Z</published>
     <updated>2026-12-22T01:06:36.000Z</updated>
     <summary type="html">最新版 macOS Tahoe 26 ISO，既可以拖拽到 Applications（应用程序）下直接安装，也可以制作启动 U 盘安装，或者在虚拟机中启动安装。另外也支持在 Windows 和 Linux 中创建可引导介质。</summary>
   </entry>
   <entry>
     <title>macOS Tahoe 26.7.5 (25G450) 正式版 DMG、ISO、IPSW 下载</title>
-    <link href="https://sysin.org/blog/macos-tahoe/?utm_source=atom"/>
-    <id>https://sysin.org/blog/macos-tahoe/</id>
+    <link href="https://sysin.cn/blog/macos-tahoe/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/macos-tahoe/</id>
     <published>2026-12-22T01:06:26.000Z</published>
     <updated>2026-12-22T01:06:26.000Z</updated>
     <summary type="html">macOS Tahoe 采用全新 Liquid Glass 设计，电话 app 和实时活动带来新连续互通体验，聚焦搜索迎来迄今最大更新，让 Mac 更强大、更高效、更智能。</summary>
   </entry>
   <entry>
     <title>macOS Sequoia 15.8.5 (24H350) Boot ISO 原版可引导映像下载</title>
-    <link href="https://sysin.org/blog/macos-sequoia-boot-iso/?utm_source=atom"/>
-    <id>https://sysin.org/blog/macos-sequoia-boot-iso/</id>
+    <link href="https://sysin.cn/blog/macos-sequoia-boot-iso/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/macos-sequoia-boot-iso/</id>
     <published>2026-12-22T01:05:20.000Z</published>
     <updated>2026-12-22T01:05:20.000Z</updated>
     <summary type="html">最新版 macOS Sequoia 15 ISO，既可以拖拽到 Applications（应用程序）下直接安装，也可以制作启动 U 盘安装，或者在虚拟机中启动安装。另外也支持在 Windows 和 Linux 中创建可引导介质。</summary>
   </entry>
   <entry>
     <title>macOS Sequoia 15.8.5 (24H350) 正式版 DMG、ISO、IPSW 下载</title>
-    <link href="https://sysin.org/blog/macos-sequoia/?utm_source=atom"/>
-    <id>https://sysin.org/blog/macos-sequoia/</id>
+    <link href="https://sysin.cn/blog/macos-sequoia/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/macos-sequoia/</id>
     <published>2026-12-22T01:05:10.000Z</published>
     <updated>2026-12-22T01:05:10.000Z</updated>
     <summary type="html">macOS Sequoia 带来最新连续互通功能 iPhone 镜像，Safari 浏览器重大更新，Apple Intelligence 掀开 AI 新篇章，排布窗口的新方式、全新密码 app 等众多全新功能令 Mac 使用体验再升级。</summary>
   </entry>
   <entry>
     <title>Apple Safari 27.3.1 - macOS 专属浏览器</title>
-    <link href="https://sysin.org/blog/apple-safari-27/?utm_source=atom"/>
-    <id>https://sysin.org/blog/apple-safari-27/</id>
+    <link href="https://sysin.cn/blog/apple-safari-27/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/apple-safari-27/</id>
     <published>2026-12-22T01:01:27.000Z</published>
     <updated>2026-12-22T01:01:27.000Z</updated>
     <summary type="html">无论在哪种 Apple 设备上，用 Safari 27 浏览器上网都再好不过。它带来健全的自定选项、强大的隐私保护功能，以及傲人的电池续航，让你随时都能自如地浏览网络。至于速度，这款飞快的浏览器更再次超越自我。</summary>
   </entry>
   <entry>
     <title>macOS Sonoma 14.8.10 (23J643) Boot ISO 原版可引导映像下载</title>
-    <link href="https://sysin.org/blog/macos-sonoma-boot-iso/?utm_source=atom"/>
-    <id>https://sysin.org/blog/macos-sonoma-boot-iso/</id>
+    <link href="https://sysin.cn/blog/macos-sonoma-boot-iso/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/macos-sonoma-boot-iso/</id>
     <published>2026-12-22T01:01:20.000Z</published>
     <updated>2026-12-22T01:01:20.000Z</updated>
     <summary type="html">最新版 macOS Sonoma 14 ISO，既可以拖拽到 Applications（应用程序）下直接安装，也可以制作启动 U 盘安装，或者在虚拟机中启动安装。另外也支持在 Windows 和 Linux 中创建可引导介质。</summary>
   </entry>
   <entry>
     <title>macOS Sonoma 14.8.10 (23J643) 正式版 ISO、IPSW、PKG 下载</title>
-    <link href="https://sysin.org/blog/macos-sonoma/?utm_source=atom"/>
-    <id>https://sysin.org/blog/macos-sonoma/</id>
+    <link href="https://sysin.cn/blog/macos-sonoma/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/macos-sonoma/</id>
     <published>2026-12-22T01:01:10.000Z</published>
     <updated>2026-12-22T01:01:10.000Z</updated>
     <summary type="html">macOS Sonoma 隆重推出更多利用小组件进行个性化设置的方式、令人眼前一亮的全新屏幕保护、Safari 浏览器和视频会议的重大更新，以及经优化的游戏体验——Tim Cook 让 Mac 体验远胜以往。</summary>
   </entry>
   <entry>
     <title>Gitea Enterprise 28.5 (Linux, FreeBSD, macOS, Windows) - 本地部署的企业级 Git 服务</title>
-    <link href="https://sysin.org/blog/gitea-enterprise/?utm_source=atom"/>
-    <id>https://sysin.org/blog/gitea-enterprise/</id>
+    <link href="https://sysin.cn/blog/gitea-enterprise/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/gitea-enterprise/</id>
     <published>2026-12-22T01:00:55.000Z</published>
     <updated>2026-12-22T01:00:55.000Z</updated>
     <summary type="html">Gitea Enterprise 是基于开源 Gitea 项目开发的增强版，主要增强了企业级的高可用架构、精细化的企业安全审计（如审计日志、高级权限控制）以及官方提供的商业技术支持。</summary>
   </entry>
   <entry>
     <title>Cisco Nexus 9000v Switch, NX-OS Release 10.7(1)F</title>
-    <link href="https://sysin.org/blog/cisco-nexus-9000v/?utm_source=atom"/>
-    <id>https://sysin.org/blog/cisco-nexus-9000v/</id>
+    <link href="https://sysin.cn/blog/cisco-nexus-9000v/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/cisco-nexus-9000v/</id>
     <published>2026-12-21T01:13:18.000Z</published>
     <updated>2026-12-21T01:13:18.000Z</updated>
     <summary type="html">Cisco Nexus 9000v Switch NX-OS 10 提供 9300v/9500v 虚拟交换平台，支持 VXLAN、EVPN、L3 路由、NX-API 与网络自动化，并持续增强虚拟机部署及管理能力。</summary>
   </entry>
   <entry>
     <title>Windows Server 2019 OVF (2026 年 12 月更新) - VMware 虚拟机模板</title>
-    <link href="https://sysin.org/blog/windows-server-2019-ovf/?utm_source=atom"/>
-    <id>https://sysin.org/blog/windows-server-2019-ovf/</id>
+    <link href="https://sysin.cn/blog/windows-server-2019-ovf/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/windows-server-2019-ovf/</id>
     <published>2026-12-21T01:09:18.000Z</published>
     <updated>2026-12-21T01:09:18.000Z</updated>
     <summary type="html">Windows Server 2019 Datacenter x64 OVF for VMware ESXi/Workstation/Fusion, updated Dec 2026 (sysin)</summary>
   </entry>
   <entry>
     <title>Windows Server 2019 中文版、英文版下载 (2026 年 12 月更新)</title>
-    <link href="https://sysin.org/blog/windows-server-2019/?utm_source=atom"/>
-    <id>https://sysin.org/blog/windows-server-2019/</id>
+    <link href="https://sysin.cn/blog/windows-server-2019/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/windows-server-2019/</id>
     <published>2026-12-21T01:08:19.000Z</published>
     <updated>2026-12-21T01:08:19.000Z</updated>
     <summary type="html">Windows Server 2019 新增 Windows Admin Center、Storage Migration Service、System Insights、ReFS 重复数据删除、Storage Replica 测试故障转移、WSL 及容器等功能。</summary>
   </entry>
   <entry>
     <title>Windows Server 2016 OVF (2026 年 12 月更新) - VMware 虚拟机模板</title>
-    <link href="https://sysin.org/blog/windows-server-2016-ovf/?utm_source=atom"/>
-    <id>https://sysin.org/blog/windows-server-2016-ovf/</id>
+    <link href="https://sysin.cn/blog/windows-server-2016-ovf/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/windows-server-2016-ovf/</id>
     <published>2026-12-21T01:08:18.000Z</published>
     <updated>2026-12-21T01:08:18.000Z</updated>
     <summary type="html">Windows Server 2016 Datacenter x64 OVF for VMware ESXi/Workstation/Fusion, updated Dec 2026 (sysin)</summary>
   </entry>
   <entry>
     <title>Windows Server 2016 中文版、英文版下载 (2026 年 12 月更新)</title>
-    <link href="https://sysin.org/blog/windows-server-2016/?utm_source=atom"/>
-    <id>https://sysin.org/blog/windows-server-2016/</id>
+    <link href="https://sysin.cn/blog/windows-server-2016/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/windows-server-2016/</id>
     <published>2026-12-21T01:08:16.000Z</published>
     <updated>2026-12-21T01:08:16.000Z</updated>
     <summary type="html">Windows Server 2016 引入 Nano Server、Windows Server 容器与 Hyper-V 容器、受防护虚拟机（Shielded VMs）、嵌套虚拟化、生产检查点及软件定义网络（SDN）等新功能，并增强 Hyper-V 虚拟化、安全防护、存储与计算弹性。</summary>
   </entry>
   <entry>
     <title>Cisco Catalyst 9800-CL Wireless Controller for Cloud, IOS XE Release 26.2.2 GA</title>
-    <link href="https://sysin.org/blog/cisco-catalyst-9800-cl/?utm_source=atom"/>
-    <id>https://sysin.org/blog/cisco-catalyst-9800-cl/</id>
+    <link href="https://sysin.cn/blog/cisco-catalyst-9800-cl/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/cisco-catalyst-9800-cl/</id>
     <published>2026-12-21T01:06:18.000Z</published>
     <updated>2026-12-21T01:06:18.000Z</updated>
     <summary type="html">面向云的思科 Catalyst 9800-CL 无线控制器，既可以部署在私有云（支持 ESXi, KVM, Hyper-V 和 NFVIS on ENCS hypervisors）, 也可以部署在公有云 IaaS 中，已经在 AWS、Azure 和 GCP marketplace 中提供。</summary>
   </entry>
   <entry>
     <title>Cisco Catalyst 9800 Wireless Controller, IOS XE Release 26.2.2 GA</title>
-    <link href="https://sysin.org/blog/cisco-catalyst-9800/?utm_source=atom"/>
-    <id>https://sysin.org/blog/cisco-catalyst-9800/</id>
+    <link href="https://sysin.cn/blog/cisco-catalyst-9800/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/cisco-catalyst-9800/</id>
     <published>2026-12-21T01:06:00.000Z</published>
     <updated>2026-12-21T01:06:00.000Z</updated>
     <summary type="html">Cisco Catalyst 9800 Wireless Controller 是基于 Cisco IOS XE 的企业级无线 LAN 控制器，采用模块化软件架构和模型驱动管理方式，通过 CAPWAP 协议实现 Cisco 无线接入点集中控制，提供 WLAN 配置管理、客户端连接管理、射频资源优化、安全策略实施、网络可视化和自动化运维能力。</summary>
   </entry>
   <entry>
     <title>Gitea 28.5.0 (Linux, FreeBSD, macOS, Windows) - 开源自托管 Git 服务</title>
-    <link href="https://sysin.org/blog/gitea/?utm_source=atom"/>
-    <id>https://sysin.org/blog/gitea/</id>
+    <link href="https://sysin.cn/blog/gitea/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/gitea/</id>
     <published>2026-12-19T01:25:55.000Z</published>
     <updated>2026-12-19T01:25:55.000Z</updated>
     <summary type="html">Gitea 是一款轻松易用的一体化自托管软件开发服务，集 Git 托管、代码审查、团队协作、软件包注册表以及 CI/CD 于一身。它基于 MIT 许可证开源，设计轻量、易于使用，并具有高度可定制性，是小型团队和大型组织的理想选择。</summary>
   </entry>
   <entry>
     <title>vCenter Server 8.0U3n OVF - 在 Fusion 和 Workstation 中快速部署 vCSA</title>
-    <link href="https://sysin.org/blog/vmware-vcenter-8-ovf/?utm_source=atom"/>
-    <id>https://sysin.org/blog/vmware-vcenter-8-ovf/</id>
+    <link href="https://sysin.cn/blog/vmware-vcenter-8-ovf/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/vmware-vcenter-8-ovf/</id>
     <published>2026-12-19T01:08:09.000Z</published>
     <updated>2026-12-19T01:08:09.000Z</updated>
     <summary type="html">本站定制 vCenter Server 8.0U3 系列 OVF，适用于 VMware Fusion 和 Workstation，也可以用于 ESXi，可通过简单直观的提示快速部署 vSphere 环境。</summary>
   </entry>
   <entry>
     <title>Arista vEOS 4.37.1F - 虚拟化的数据中心和云网络可扩展操作系统</title>
-    <link href="https://sysin.org/blog/arista-veos/?utm_source=atom"/>
-    <id>https://sysin.org/blog/arista-veos/</id>
+    <link href="https://sysin.cn/blog/arista-veos/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/arista-veos/</id>
     <published>2026-12-19T01:00:30.000Z</published>
     <updated>2026-12-19T01:00:30.000Z</updated>
     <summary type="html">Arista vEOS 是 Arista Networks 提供的虚拟化网络操作系统，旨在将 EOS 的所有功能带入虚拟化平台中。它允许用户在虚拟化环境中运行完整的 EOS 系统，无需物理硬件交换机。</summary>
   </entry>
   <entry>
     <title>Arista cEOS 4.37.1F - 针对云原生环境设计的容器化网络操作系统</title>
-    <link href="https://sysin.org/blog/arista-ceos/?utm_source=atom"/>
-    <id>https://sysin.org/blog/arista-ceos/</id>
+    <link href="https://sysin.cn/blog/arista-ceos/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/arista-ceos/</id>
     <published>2026-12-19T01:00:10.000Z</published>
     <updated>2026-12-19T01:00:10.000Z</updated>
     <summary type="html">Arista cEOS 是 Arista Networks 针对云原生环境设计的容器化网络操作系统。它将 Arista EOS 封装为容器，使其能够在标准容器平台（如 Docker、Kubernetes）上运行，从而提供灵活的网络功能部署。</summary>
   </entry>
   <entry>
     <title>Arista EOS 4.37.1F 发布 - 适用于下一代数据中心和云网络的可扩展操作系统</title>
-    <link href="https://sysin.org/blog/arista-eos/?utm_source=atom"/>
-    <id>https://sysin.org/blog/arista-eos/</id>
+    <link href="https://sysin.cn/blog/arista-eos/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/arista-eos/</id>
     <published>2026-12-19T01:00:01.000Z</published>
     <updated>2026-12-19T01:00:01.000Z</updated>
     <summary type="html">Arista EOS 是一个完全可编程且高度模块化的基于 Linux 的网络操作系统，使用熟悉的行业标准 CLI，并在 Arista 交换系列中运行单个二进制软件映像。</summary>
   </entry>
   <entry>
     <title>VMware vCenter Server 8.0U3n 发布 - 集中管理 vSphere 环境</title>
-    <link href="https://sysin.org/blog/vmware-vcenter-8-u3/?utm_source=atom"/>
-    <id>https://sysin.org/blog/vmware-vcenter-8-u3/</id>
+    <link href="https://sysin.cn/blog/vmware-vcenter-8-u3/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/vmware-vcenter-8-u3/</id>
     <published>2026-12-18T01:18:08.000Z</published>
     <updated>2026-12-18T01:18:08.000Z</updated>
     <summary type="html">VMware vCenter Server 8.0U3 提供强大的数据中心集中管理能力。支持近乎零停机的版本更新、增强型 vLCM 镜像定制与 AI/GPU 算力集群监控，全面提升企业虚拟化基础设施的运维效率与可靠性。</summary>
   </entry>
   <entry>
     <title>VMware Workstation Pro 26H2 macOS Unlocker &amp; OEM BIOS 2.7 for Linux 定制版</title>
-    <link href="https://sysin.org/blog/vmware-workstation-unlocker-linux/?utm_source=atom"/>
-    <id>https://sysin.org/blog/vmware-workstation-unlocker-linux/</id>
+    <link href="https://sysin.cn/blog/vmware-workstation-unlocker-linux/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/vmware-workstation-unlocker-linux/</id>
     <published>2026-12-18T01:16:10.000Z</published>
     <updated>2026-12-18T01:16:10.000Z</updated>
     <summary type="html">最新 VMware Workstation for Linux 定制版发布！macOS Unlocker 支持 macOS Tohoe，Dell 2.7 BIOS EFI64 ROM 支持 Windows Server 2025。</summary>
   </entry>
   <entry>
     <title>VMware Workstation Pro 26H2 macOS Unlocker &amp; OEM BIOS 2.7 for Windows 定制版</title>
-    <link href="https://sysin.org/blog/vmware-workstation-unlocker-windows/?utm_source=atom"/>
-    <id>https://sysin.org/blog/vmware-workstation-unlocker-windows/</id>
+    <link href="https://sysin.cn/blog/vmware-workstation-unlocker-windows/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/vmware-workstation-unlocker-windows/</id>
     <published>2026-12-18T01:16:08.000Z</published>
     <updated>2026-12-18T01:16:08.000Z</updated>
     <summary type="html">最新 VMware Workstation for Windows 定制版发布！macOS Unlocker 支持 macOS Tohoe，Dell 2.7 BIOS EFI64 ROM 支持 Windows Server 2025。</summary>
   </entry>
   <entry>
     <title>VMware Workstation Pro 26H2 macOS Unlocker &amp; OEM BIOS 2.7 定制版</title>
-    <link href="https://sysin.org/blog/vmware-workstation-unlocker/?utm_source=atom"/>
-    <id>https://sysin.org/blog/vmware-workstation-unlocker/</id>
+    <link href="https://sysin.cn/blog/vmware-workstation-unlocker/?utm_source=atom"/>
+    <id>https://sysin.cn/blog/vmware-workstation-unlocker/</id>
     <published>2026-12-18T01:16:05.000Z</published>
     <updated>2026-12-18T01:16:05.000Z</updated>
     <summary type="html">最新 VMware Workstation 定制版发布！macOS Unlocker 支持 macOS Tohoe，Dell 2.7 BIOS EFI64 ROM 支持 Windows Server 2025。</summary>
