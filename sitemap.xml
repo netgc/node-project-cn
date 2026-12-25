@@ -1,64 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
+  <loc>https://sysin.org/blog/kali-linux/</loc>
+  <lastmod>2026-12-25</lastmod>
+</url>
+<url>
   <loc>https://sysin.org/blog/cisco-isr-1000/</loc>
   <lastmod>2026-12-25</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/cisco-isr-4000/</loc>
-  <lastmod>2026-12-25</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/cisco-catalyst-9100/</loc>
-  <lastmod>2026-12-25</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/vmware-esxi-9-oem/</loc>
-  <lastmod>2026-12-25</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/oxygen-forensic-detective-19/</loc>
-  <lastmod>2026-12-24</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/cisco-firepower-10/</loc>
-  <lastmod>2026-12-24</lastmod>
 </url>
 <url>
   <loc>https://sysin.org/blog/cisco-fmc-10/</loc>
   <lastmod>2026-12-24</lastmod>
 </url>
 <url>
-  <loc>https://sysin.org/blog/adobe-acrobat/</loc>
+  <loc>https://sysin.org/blog/cisco-firepower-10/</loc>
   <lastmod>2026-12-24</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/cisco-secure-client-5/</loc>
-  <lastmod>2026-12-24</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/vmware/</loc>
-  <lastmod>2026-12-23</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/macos-tahoe/</loc>
-  <lastmod>2026-12-23</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/macos-sequoia/</loc>
-  <lastmod>2026-12-23</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/macos-sonoma/</loc>
-  <lastmod>2026-12-23</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/kali-linux/</loc>
-  <lastmod>2026-12-23</lastmod>
-</url>
-<url>
-  <loc>https://sysin.org/blog/vmware-cloud-foundation-9/</loc>
-  <lastmod>2026-12-23</lastmod>
 </url>
 <url>
   <loc>https://sysin.org/blog/macos-golden-gate-boot-iso/</loc>
@@ -73,7 +29,15 @@
   <lastmod>2026-12-22</lastmod>
 </url>
 <url>
+  <loc>https://sysin.org/blog/macos-tahoe/</loc>
+  <lastmod>2026-12-22</lastmod>
+</url>
+<url>
   <loc>https://sysin.org/blog/macos-sequoia-boot-iso/</loc>
+  <lastmod>2026-12-22</lastmod>
+</url>
+<url>
+  <loc>https://sysin.org/blog/macos-sequoia/</loc>
   <lastmod>2026-12-22</lastmod>
 </url>
 <url>
@@ -82,6 +46,10 @@
 </url>
 <url>
   <loc>https://sysin.org/blog/macos-sonoma-boot-iso/</loc>
+  <lastmod>2026-12-22</lastmod>
+</url>
+<url>
+  <loc>https://sysin.org/blog/macos-sonoma/</loc>
   <lastmod>2026-12-22</lastmod>
 </url>
 <url>
@@ -177,6 +145,10 @@
   <lastmod>2026-12-16</lastmod>
 </url>
 <url>
+  <loc>https://sysin.org/blog/adobe-acrobat/</loc>
+  <lastmod>2026-12-16</lastmod>
+</url>
+<url>
   <loc>https://sysin.org/blog/wps-for-win/</loc>
   <lastmod>2026-12-16</lastmod>
 </url>
@@ -255,6 +227,10 @@
 <url>
   <loc>https://sysin.org/blog/pvs-studio/</loc>
   <lastmod>2026-12-11</lastmod>
+</url>
+<url>
+  <loc>https://sysin.org/blog/oxygen-forensic-detective-19/</loc>
+  <lastmod>2026-12-10</lastmod>
 </url>
 <url>
   <loc>https://sysin.org/blog/burp-suite-pro/</loc>
@@ -417,6 +393,10 @@
   <lastmod>2026-12-01</lastmod>
 </url>
 <url>
+  <loc>https://sysin.org/blog/vmware/</loc>
+  <lastmod>2026-12-01</lastmod>
+</url>
+<url>
   <loc>https://sysin.org/blog/macos/</loc>
   <lastmod>2026-12-01</lastmod>
 </url>
@@ -462,6 +442,10 @@
 </url>
 <url>
   <loc>https://sysin.org/blog/vmware-nsx-9/</loc>
+  <lastmod>2026-11-25</lastmod>
+</url>
+<url>
+  <loc>https://sysin.org/blog/vmware-cloud-foundation-9/</loc>
   <lastmod>2026-11-25</lastmod>
 </url>
 <url>
@@ -514,6 +498,10 @@
 </url>
 <url>
   <loc>https://sysin.org/blog/vmware-esxi-9-sysin/</loc>
+  <lastmod>2026-11-25</lastmod>
+</url>
+<url>
+  <loc>https://sysin.org/blog/vmware-esxi-9-oem/</loc>
   <lastmod>2026-11-25</lastmod>
 </url>
 <url>
@@ -694,6 +682,10 @@
 </url>
 <url>
   <loc>https://sysin.org/blog/rhel-9/</loc>
+  <lastmod>2026-11-13</lastmod>
+</url>
+<url>
+  <loc>https://sysin.org/blog/cisco-secure-client-5/</loc>
   <lastmod>2026-11-13</lastmod>
 </url>
 <url>
@@ -1825,6 +1817,10 @@
   <lastmod>2025-12-28</lastmod>
 </url>
 <url>
+  <loc>https://sysin.org/blog/cisco-isr-4000/</loc>
+  <lastmod>2025-12-18</lastmod>
+</url>
+<url>
   <loc>https://sysin.org/blog/studio-3t-2025/</loc>
   <lastmod>2025-12-17</lastmod>
 </url>
@@ -2635,6 +2631,10 @@
 <url>
   <loc>https://sysin.org/blog/vmware-tkg-2/</loc>
   <lastmod>2024-09-13</lastmod>
+</url>
+<url>
+  <loc>https://sysin.org/blog/cisco-catalyst-9100/</loc>
+  <lastmod>2024-09-07</lastmod>
 </url>
 <url>
   <loc>https://sysin.org/blog/magnet-acquire/</loc>

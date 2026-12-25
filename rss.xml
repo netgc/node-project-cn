@@ -12,7 +12,7 @@
     </image>
     <atom:link href="https://sysin.org/rss.xml" rel="self" type="application/rss+xml"/>
     <description>专注于操作系统级和 IT 专业类软件产品分享和技术研究</description>
-    <pubDate>Fri, 25 Dec 2026 05:54:51 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 01:18:38 GMT</pubDate>
     <generator>sysin.org</generator>
     <item>
       <title>Cisco ISR 1000 Series IOS XE 26.2.2 GA - 思科 1000 系列路由器系统软件</title>
@@ -40,7 +40,7 @@
       <link>https://sysin.org/blog/kali-linux/?utm_source=rss</link>
       <guid>https://sysin.org/blog/kali-linux/</guid>
       <pubDate>Wed, 23 Dec 2026 01:18:00 GMT</pubDate>
-      <description>Kali Linux 2026 是基于 Debian 的 Linux 发行版，旨在进行高级渗透测试和安全审核。</description>
+      <description>Kali Linux 2026 是基于 Debian 的 Linux 发行版，旨在进行高级渗透测试和安全审核。Kali Linux 包含数百种工具，可用于各种信息安全任务，例如渗透测试，安全研究，计算机取证和逆向工程。</description>
     </item>
     <item>
       <title>macOS Golden Gate 27.3.1 (26C91) Boot ISO 原版可引导映像下载</title>

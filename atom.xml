@@ -3,7 +3,7 @@
   <title>sysin</title><icon>https://sysin.org/img/favicon.png</icon><subtitle>SYStem INside | 软件技术</subtitle>
   <link href="https://sysin.org/atom.xml" rel="self"/>
   <link href="https://sysin.org/"/>
-  <updated>2026-12-25T05:54:51.510Z</updated>
+  <updated>2026-12-25T01:18:38.000Z</updated>
   <id>https://sysin.org/</id>
   <author>
     <name>sysin</name><email>e-mail_address</email>
@@ -14,7 +14,7 @@
     <link href="https://sysin.org/blog/cisco-isr-1000/?utm_source=atom"/>
     <id>https://sysin.org/blog/cisco-isr-1000/</id>
     <published>2026-12-25T01:18:38.000Z</published>
-    <updated>2026-12-25T05:54:51.510Z</updated>
+    <updated>2026-12-25T01:18:38.000Z</updated>
     <summary type="html">思科 1000 系列集成多业务路由器 (ISR) 是便于部署和管理的非模块化高性能路由器。该系列路由器体积虽小但功能强大，可提供高度安全的宽带、城域以太网和无线局域网连接。</summary>
   </entry>
   <entry>
@@ -22,7 +22,7 @@
     <link href="https://sysin.org/blog/cisco-fmc-10/?utm_source=atom"/>
     <id>https://sysin.org/blog/cisco-fmc-10/</id>
     <published>2026-12-24T01:17:10.000Z</published>
-    <updated>2026-12-24T03:06:48.034Z</updated>
+    <updated>2026-12-24T01:17:10.000Z</updated>
     <summary type="html">Cisco FMCv 10 重新设计管理界面，新增多用户协同编辑访问控制策略和全新解密策略界面，增强 EVE 威胁检测、动态安全策略及设备升级管理，并支持 OpenStack Caracal。</summary>
   </entry>
   <entry>
@@ -30,7 +30,7 @@
     <link href="https://sysin.org/blog/cisco-firepower-10/?utm_source=atom"/>
     <id>https://sysin.org/blog/cisco-firepower-10/</id>
     <published>2026-12-24T01:15:10.000Z</published>
-    <updated>2026-12-24T03:10:30.968Z</updated>
+    <updated>2026-12-24T01:15:10.000Z</updated>
     <summary type="html">适用于私有云的 Cisco Secure Firewall Threat Defense Virtual，保护您的私有云环境的动态安全，通过统一策略控制、集中管理和高级威胁防御，在领先的私有云环境中保护您的应用和数据。</summary>
   </entry>
   <entry>
@@ -38,8 +38,8 @@
     <link href="https://sysin.org/blog/kali-linux/?utm_source=atom"/>
     <id>https://sysin.org/blog/kali-linux/</id>
     <published>2026-12-23T01:18:00.000Z</published>
-    <updated>2026-12-23T03:22:48.955Z</updated>
-    <summary type="html">Kali Linux 2026 是基于 Debian 的 Linux 发行版，旨在进行高级渗透测试和安全审核。</summary>
+    <updated>2026-12-25T06:12:06.737Z</updated>
+    <summary type="html">Kali Linux 2026 是基于 Debian 的 Linux 发行版，旨在进行高级渗透测试和安全审核。Kali Linux 包含数百种工具，可用于各种信息安全任务，例如渗透测试，安全研究，计算机取证和逆向工程。</summary>
   </entry>
   <entry>
     <title>macOS Golden Gate 27.3.1 (26C91) Boot ISO 原版可引导映像下载</title>
@@ -70,7 +70,7 @@
     <link href="https://sysin.org/blog/macos-tahoe/?utm_source=atom"/>
     <id>https://sysin.org/blog/macos-tahoe/</id>
     <published>2026-12-22T01:06:26.000Z</published>
-    <updated>2026-12-23T03:31:19.433Z</updated>
+    <updated>2026-12-22T01:06:26.000Z</updated>
     <summary type="html">macOS Tahoe 采用全新 Liquid Glass 设计，电话 app 和实时活动带来新连续互通体验，聚焦搜索迎来迄今最大更新，让 Mac 更强大、更高效、更智能。</summary>
   </entry>
   <entry>
@@ -86,7 +86,7 @@
     <link href="https://sysin.org/blog/macos-sequoia/?utm_source=atom"/>
     <id>https://sysin.org/blog/macos-sequoia/</id>
     <published>2026-12-22T01:05:10.000Z</published>
-    <updated>2026-12-23T03:31:11.985Z</updated>
+    <updated>2026-12-22T01:05:10.000Z</updated>
     <summary type="html">macOS Sequoia 带来最新连续互通功能 iPhone 镜像，Safari 浏览器重大更新，Apple Intelligence 掀开 AI 新篇章，排布窗口的新方式、全新密码 app 等众多全新功能令 Mac 使用体验再升级。</summary>
   </entry>
   <entry>
@@ -110,7 +110,7 @@
     <link href="https://sysin.org/blog/macos-sonoma/?utm_source=atom"/>
     <id>https://sysin.org/blog/macos-sonoma/</id>
     <published>2026-12-22T01:01:10.000Z</published>
-    <updated>2026-12-23T03:31:05.123Z</updated>
+    <updated>2026-12-22T01:01:10.000Z</updated>
     <summary type="html">macOS Sonoma 隆重推出更多利用小组件进行个性化设置的方式、令人眼前一亮的全新屏幕保护、Safari 浏览器和视频会议的重大更新，以及经优化的游戏体验——Tim Cook 让 Mac 体验远胜以往。</summary>
   </entry>
   <entry>
