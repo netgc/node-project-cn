@@ -1,0 +1,3 @@
+# vercel Waline reRewrite
+User-agent: *
+Disallow: /

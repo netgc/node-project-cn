@@ -1,7 +1,7 @@
 User-agent: *
 Disallow: /*?
 Disallow: /search/
-Disallow: /img/pay/
+Disallow: /img/
 
 User-agent: archive.org_bot
 Disallow: /
